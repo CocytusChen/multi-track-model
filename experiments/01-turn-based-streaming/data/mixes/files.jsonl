@@ -1,0 +1,15 @@
+{"file": "cf/gsm8k_train/groups.jsonl", "config": "gsm8k_cf_groups", "split": "gsm8k_train", "rows": 15116}
+{"file": "cf/gsm8k_test/groups.jsonl", "config": "gsm8k_cf_groups", "split": "gsm8k_test", "rows": 2721}
+{"file": "cf/events_train/groups.jsonl", "config": "gsm8k_cf_groups", "split": "events_train", "rows": 9058}
+{"file": "cf/t7/groups.jsonl", "config": "gsm8k_cf_groups", "split": "t7", "rows": 600}
+{"file": "t7/o1_items.jsonl", "config": "gsm8k_items", "split": "t7_o1", "rows": 300}
+{"file": "t7/null_items.jsonl", "config": "gsm8k_items", "split": "t7_null", "rows": 300}
+{"file": "r4/items.jsonl", "config": "gsm8k_items", "split": "event_items", "rows": 9108}
+{"file": "stage_b/general_train.jsonl", "config": "dolly_general_items", "split": "train", "rows": 3000}
+{"file": "stage_b/general_eval.jsonl", "config": "dolly_general_items", "split": "eval", "rows": 300}
+{"file": "stage_c/qfirst_eval.jsonl", "config": "squad_hotpotqa_qfirst_items", "split": "eval", "rows": 200}
+{"file": "stage_c/qfirst_eval.jsonl", "config": "musique_qfirst_items", "split": "eval", "rows": 100}
+{"file": "stage_c/qfirst_rl.jsonl", "config": "squad_hotpotqa_qfirst_items", "split": "rl", "rows": 1000}
+{"file": "stage_c/qfirst_rl.jsonl", "config": "musique_qfirst_items", "split": "rl", "rows": 500}
+{"file": "eval/squad_items.jsonl", "config": "squad_hotpotqa_squad_eval", "split": "items", "rows": 753}
+{"file": "cf/squad/groups.jsonl", "config": "squad_hotpotqa_squad_eval", "split": "cf_groups", "rows": 253}

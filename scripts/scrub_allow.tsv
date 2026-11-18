@@ -1,0 +1,7 @@
+# Reviewed false positives of scripts/check_scrub.py (no site, hardware or personal details): file glob, row id (or *), regex in the hit context.
+gsm8k_traces/*.parquet	l2/gsm8k_3157/1	GB
+dolly_traces/*.parquet	tx3gm/dolly/8634	@somecompany\.com
+dolly_traces/*.parquet	tx3gm/dolly/9362	@sunsetbeachhouse\.com
+dolly_traces/*.parquet	tx2/dolly/10625	RTX 2070
+musique_traces/*.parquet	*	Frankfurt am Main|Danube, Main|Main [Rr]iver|on the Main
+squad_hotpotqa_traces/*.parquet	*	Frankfurt am Main|Main [Rr]iver|the Main\b

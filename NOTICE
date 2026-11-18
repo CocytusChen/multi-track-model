@@ -1,0 +1,75 @@
+Multi-Track Model (multi-track-model)
+https://github.com/CocytusChen/multi-track-model
+Copyright 2026 Cocytus Chen
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE). Data items that we generated from our
+own templates (constraint sentences, timing items, event templates) are released under the same licence, unless an
+item wraps third-party text, in which case it carries that source's licence as listed below.
+
+----------------------------------------------------------------------------------------------------------------
+Third-party data used in the released data subsets
+----------------------------------------------------------------------------------------------------------------
+Each data subset ships with its own LICENSE and ATTRIBUTION file. The training traces contain the source text (the
+question, passage or instruction, split into rounds) and model outputs generated with Qwen3-1.7B (Apache-2.0,
+https://huggingface.co/Qwen/Qwen3-1.7B). Changes: texts were split into rounds, re-timed with pause ticks, and
+combined with generated thinking and replies; some items carry an appended constraint or a correction event.
+
+- GSM8K (openai/gsm8k). MIT License. Copyright (c) 2021 OpenAI.
+  https://github.com/openai/grade-school-math  -> experiments/01-turn-based-streaming/data/gsm8k/ (math traces, event traces, counterfactual eval groups)
+- databricks-dolly-15k. Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0). Databricks, Inc.
+  https://huggingface.co/datasets/databricks/databricks-dolly-15k  -> experiments/01-turn-based-streaming/data/dolly/ (general traces, multi-round
+  general traces, constraint items wrapping Dolly prompts), released under CC BY-SA 3.0 [or 4.0: the user's choice].
+- SQuAD v1.1. Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0). Rajpurkar et al., 2016.
+  https://rajpurkar.github.io/SQuAD-explorer/  -> experiments/01-turn-based-streaming/data/squad_hotpotqa/
+- HotpotQA. Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0). Yang et al., 2018.
+  https://hotpotqa.github.io/  -> experiments/01-turn-based-streaming/data/squad_hotpotqa/
+- MuSiQue. Creative Commons Attribution 4.0 (CC BY 4.0). Trivedi et al., 2022.
+  https://github.com/StonyBrookNLP/musique  -> experiments/01-turn-based-streaming/data/musique/
+- AMI Meeting Corpus (manual annotations v1.6.2; individual headset audio for 40 meetings, used only to measure
+  pauses). Creative Commons Attribution 4.0 (CC BY 4.0). "AMI Meeting Corpus, AMI Consortium
+  (https://groups.inf.ed.ac.uk/ami/corpus/), licensed under CC BY 4.0." Only derived pause statistics are released
+  (experiments/01-turn-based-streaming/data/ami_pauses/); no AMI text or audio.
+
+Evaluation-only data (loaded at evaluation time, not redistributed):
+- IFEval (google/IFEval), Apache-2.0. https://huggingface.co/datasets/google/IFEval
+- MATH-500 (HuggingFaceH4/MATH-500, from the MATH dataset, Hendrycks et al., 2021), MIT.
+  https://huggingface.co/datasets/HuggingFaceH4/MATH-500
+- SQuAD v1.1 dev, see above.
+
+----------------------------------------------------------------------------------------------------------------
+Third-party software
+----------------------------------------------------------------------------------------------------------------
+Used as dependencies (not redistributed): PyTorch (BSD-3-Clause), Hugging Face transformers / datasets / accelerate /
+peft / trl (Apache-2.0), vLLM (Apache-2.0), lm-evaluation-harness (MIT; IFEval scoring and instruction classes),
+math-verify (Apache-2.0), Silero VAD (MIT), scikit-learn (BSD-3-Clause), langdetect (MIT).
+[Checked against package metadata on 2026-11-17 except Silero VAD and transformers; re-check before release.]
+
+Files copied or adapted from third-party code (original headers kept where the upstream file has one). All prompt
+wording in this repository, including the answer-format lines, is our own:
+- experiments/01-turn-based-streaming/tasks_lmeval/ifeval_end_think/ifeval_end_think.yaml: adapted from EleutherAI lm-evaluation-harness v0.4.13,
+  lm_eval/tasks/ifeval/ifeval.yaml (changed: task name, doc_to_text, max_gen_toks). MIT License, reproduced below.
+
+
+lm-evaluation-harness licence (MIT):
+
+MIT License
+
+Copyright (c) 2020 EleutherAI
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

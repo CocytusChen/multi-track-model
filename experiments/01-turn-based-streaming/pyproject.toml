@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "turnstream"
+version = "0.1.0"
+description = "Experiment 01 of Multi-Track Model: turn-based streaming input (code for data generation, SFT, GRPO and evaluation)"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Cocytus Chen" }]
+dependencies = []
+
+[project.optional-dependencies]
+# Pinned environments: requirements/train.txt, requirements/vllm.txt, requirements/silero.txt
+train = ["torch==2.8.0", "transformers==4.57.1", "accelerate==1.10.1", "peft==0.17.1", "trl==0.24.0",
+         "datasets==4.2.0", "math-verify[antlr4_13_2]==0.8.0"]
+vllm = ["vllm==0.32.0", "lm_eval==0.4.13", "langdetect==1.0.9", "scikit-learn==1.9.1", "scipy"]
+silero = ["silero-vad==6.2.3", "onnxruntime==1.32.0"]
+dev = ["pytest"]
+
+[project.urls]
+Repository = "https://github.com/CocytusChen/multi-track-model"
+
+[tool.setuptools.packages.find]
+include = ["turnstream*"]

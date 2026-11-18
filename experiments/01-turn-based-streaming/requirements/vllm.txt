@@ -1,0 +1,17 @@
+# Generation and evaluation environment (vLLM: data generation, the GRPO rollout worker, the pause suite, Stage A
+# evals, lm-eval retention, the general-item builder, the AMI energy VAD). Python 3.12.
+#   uv pip install -r requirements/vllm.txt && uv pip install -e .
+vllm==0.32.0
+torch==2.13.0
+transformers==5.19.0
+lm_eval==0.4.13
+datasets==5.1.0
+huggingface-hub==2.3.0
+tokenizers==0.23.3
+safetensors==0.8.0
+numpy==2.3.5
+scipy==1.18.1
+scikit-learn==1.9.1
+langdetect==1.0.9
+immutabledict==4.3.1
+nltk==3.10.4

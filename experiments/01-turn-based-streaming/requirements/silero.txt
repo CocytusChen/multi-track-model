@@ -1,0 +1,6 @@
+# Silero VAD cross-check of the AMI pause re-measurement (CPU only; optional: scripts/data/ami_pmf.sh). Python 3.13.
+#   uv pip install --index-url https://download.pytorch.org/whl/cpu torch==2.15.0 && uv pip install -r requirements/silero.txt
+torch==2.15.0
+silero-vad==6.2.3
+onnxruntime==1.32.0
+numpy==2.5.5

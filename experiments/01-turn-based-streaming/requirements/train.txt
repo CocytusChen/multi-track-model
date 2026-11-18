@@ -1,0 +1,20 @@
+# Training environment (SFT, the GRPO trainer, CPU data builders, MATH500 scoring). Python 3.12.
+# Install torch from the CUDA 12.8 index first, e.g.
+#   uv pip install --index-url https://download.pytorch.org/whl/cu128 torch==2.8.0
+#   uv pip install -r requirements/train.txt && uv pip install -e .
+torch==2.8.0
+transformers==4.57.1
+accelerate==1.10.1
+peft==0.17.1
+trl==0.24.0
+datasets==4.2.0
+huggingface-hub==0.36.2
+tokenizers==0.22.2
+safetensors==0.8.0
+numpy==2.5.4
+sympy==1.14.0
+latex2sympy2==1.9.1
+sentencepiece==0.2.2
+protobuf==7.36.2
+math-verify[antlr4_13_2]==0.8.0
+pytest==9.1.1

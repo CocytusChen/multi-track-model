@@ -1,0 +1,146 @@
+{
+ "dolly_traces": {
+  "train": [
+   2134,
+   [
+    "dolly_traces/train-00000-of-00001.parquet"
+   ]
+  ]
+ },
+ "gsm8k_traces": {
+  "train": [
+   6917,
+   [
+    "gsm8k_traces/train-00000-of-00002.parquet",
+    "gsm8k_traces/train-00001-of-00002.parquet"
+   ]
+  ]
+ },
+ "musique_traces": {
+  "train": [
+   225,
+   [
+    "musique_traces/train-00000-of-00001.parquet"
+   ]
+  ]
+ },
+ "squad_hotpotqa_traces": {
+  "train": [
+   693,
+   [
+    "squad_hotpotqa_traces/train-00000-of-00001.parquet"
+   ]
+  ]
+ },
+ "gsm8k_cf_groups": {
+  "gsm8k_train": [
+   15116,
+   [
+    "gsm8k_cf_groups/gsm8k_train-00000-of-00002.parquet",
+    "gsm8k_cf_groups/gsm8k_train-00001-of-00002.parquet"
+   ]
+  ],
+  "gsm8k_test": [
+   2721,
+   [
+    "gsm8k_cf_groups/gsm8k_test-00000-of-00001.parquet"
+   ]
+  ],
+  "events_train": [
+   9058,
+   [
+    "gsm8k_cf_groups/events_train-00000-of-00001.parquet"
+   ]
+  ],
+  "t7": [
+   600,
+   [
+    "gsm8k_cf_groups/t7-00000-of-00001.parquet"
+   ]
+  ]
+ },
+ "gsm8k_items": {
+  "t7_o1": [
+   300,
+   [
+    "gsm8k_items/t7_o1-00000-of-00001.parquet"
+   ]
+  ],
+  "t7_null": [
+   300,
+   [
+    "gsm8k_items/t7_null-00000-of-00001.parquet"
+   ]
+  ],
+  "event_items": [
+   9108,
+   [
+    "gsm8k_items/event_items-00000-of-00001.parquet"
+   ]
+  ]
+ },
+ "dolly_general_items": {
+  "train": [
+   3000,
+   [
+    "dolly_general_items/train-00000-of-00001.parquet"
+   ]
+  ],
+  "eval": [
+   300,
+   [
+    "dolly_general_items/eval-00000-of-00001.parquet"
+   ]
+  ]
+ },
+ "squad_hotpotqa_qfirst_items": {
+  "eval": [
+   200,
+   [
+    "squad_hotpotqa_qfirst_items/eval-00000-of-00001.parquet"
+   ]
+  ],
+  "rl": [
+   1000,
+   [
+    "squad_hotpotqa_qfirst_items/rl-00000-of-00001.parquet"
+   ]
+  ]
+ },
+ "musique_qfirst_items": {
+  "eval": [
+   100,
+   [
+    "musique_qfirst_items/eval-00000-of-00001.parquet"
+   ]
+  ],
+  "rl": [
+   500,
+   [
+    "musique_qfirst_items/rl-00000-of-00001.parquet"
+   ]
+  ]
+ },
+ "squad_hotpotqa_squad_eval": {
+  "items": [
+   753,
+   [
+    "squad_hotpotqa_squad_eval/items-00000-of-00001.parquet"
+   ]
+  ],
+  "cf_groups": [
+   253,
+   [
+    "squad_hotpotqa_squad_eval/cf_groups-00000-of-00001.parquet"
+   ]
+  ]
+ },
+ "ami_pauses": {
+  "train": [
+   2,
+   [
+    "ami_pauses/train-00000-of-00001.parquet"
+   ]
+  ]
+ }
+}
