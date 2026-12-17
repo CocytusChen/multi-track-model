@@ -1,0 +1,4 @@
+{"task":"corr","source":"old_p2","id":"corr/1026","kind":"streaming","reason":"contam_t7_632"}
+{"task":"chat","source":"chat","id":"chat/gsm8k_train/20","kind":"chat","reason":"contam_t7_632"}
+{"task":"gsm8k","source":"new_p2v2","id":"gsm8k/fr_935","kind":"streaming","reason":"contam_math500_258"}
+{"task":"null","source":"new_p2v2","id":"null/fr_717","kind":"streaming","reason":"contam_math500_258"}

@@ -1,0 +1,23 @@
+# Install this file in a dedicated Python 3.12 environment.
+datasets==5.1.0
+huggingface-hub==2.3.0
+langdetect==1.0.9
+latex2sympy2-extended==1.10.2
+lm-eval[ifeval]==0.4.13
+math-verify[antlr4_13_2]==0.8.0
+misaki==0.9.4
+nltk==3.10.4
+num2words==0.5.14
+numpy==2.3.5
+pyarrow==26.0.0
+pytest==9.2.0
+safetensors==0.8.0
+scikit-learn==1.9.1
+scipy==1.18.1
+spacy==3.8.7
+sympy==1.14.0
+tokenizers==0.23.3
+torch==2.13.0
+torchaudio==2.11.0
+transformers==5.19.0
+vllm==0.32.0

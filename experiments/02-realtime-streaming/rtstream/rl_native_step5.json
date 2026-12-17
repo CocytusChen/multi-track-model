@@ -1,0 +1,14 @@
+{
+  "ckpt_5/added_tokens.json": "2ac8f0c5f332754733a68fd8a619981e471aae4c6990278cc28ee96c4c1eed0d",
+  "ckpt_5/chat_template.jinja": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+  "ckpt_5/config.json": "8b6c8f6c3e3adb614cdf49677300c2ce3962ae3eb4490f3a5023d4841c0fe3a7",
+  "ckpt_5/DONE": "77f46f366582b4ff477c38ee1ef3089b7b3015c71fc8f87cc7f31af6e8e6e603",
+  "ckpt_5/generation_config.json": "d3e057bbca66b92f33a8bdc6a1301014e0e4ab69b3b3fd2e442d9fe0c69f3431",
+  "ckpt_5/merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+  "ckpt_5/model.safetensors": "18e9a9d2e7aad6145c71893ea0b3b900ca2d2b50dc43226e40f84857ffb4d873",
+  "ckpt_5/special_tokens_map.json": "872a62732fe3aa28897084c357cd9118bc1cec0e0a69c6938386ff8767353100",
+  "ckpt_5/tokenizer_config.json": "a58ea2bc80e150112f3a9a7d09c703ecaa11ad7f8ba9a523fe22c6f84612adf0",
+  "ckpt_5/tokenizer.json": "202b247d811033992f023a42b0e3d02750a9b74eedac63e8f9812f4b3836eeb2",
+  "ckpt_5/vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+  "resume.pt": "3aa3d2e4a4ba9a5929e80d7ebc89464169ee9ff3289e6343e6e1f8b2825e95f7"
+}

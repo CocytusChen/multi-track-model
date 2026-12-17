@@ -1,0 +1,34 @@
+# IFEval with the layout E end-of-input mark appended (smodel.render_event.END_MARK): a layout E model waits
+# (empty reply) until the input is closed, so plain IFEval conflates waiting with instruction following.
+# ifeval_end_think: run with thinking on (run_retention.sh sets enable_thinking=True, think_end_token=</think>); the
+# reasoning is stripped before scoring. A layout E model trained with "<think>\n\n</think>" before every wait round
+# reads the forced empty think block of non-thinking mode as a wait, so this is its fair IFEval.
+task: ifeval_end_think
+dataset_path: google/IFEval
+dataset_name: null
+output_type: generate_until
+test_split: train
+num_fewshot: 0
+doc_to_text: "{{prompt}}\n[end of input]"
+doc_to_target: 0
+generation_kwargs:
+  until: []
+  do_sample: false
+  temperature: 0.0
+  max_gen_toks: 6144
+process_results: !function utils.process_results
+metric_list:
+  - metric: prompt_level_strict_acc
+    aggregation: mean
+    higher_is_better: true
+  - metric: inst_level_strict_acc
+    aggregation: !function utils.agg_inst_level_acc
+    higher_is_better: true
+  - metric: prompt_level_loose_acc
+    aggregation: mean
+    higher_is_better: true
+  - metric: inst_level_loose_acc
+    aggregation: !function utils.agg_inst_level_acc
+    higher_is_better: true
+metadata:
+  version: 4.0

@@ -1,0 +1,542 @@
+55369da6a49ac0db153a54eb1b9dc54dd3786408f9c0e7bb5404d409906d5f2b
+ifeval/0/speech_mid	punctuation:no_comma@2	detectable_format:number_highlighted_sections@2	length_constraints:number_words@1
+ifeval/1/speech_mid	punctuation:no_comma@2
+ifeval/2/speech_mid	detectable_content:number_placeholders@2
+ifeval/3/speech_mid	combination:repeat_prompt@4-6	detectable_format:title@2
+ifeval/4/speech_mid	change_case:english_lowercase@3
+ifeval/5/speech_mid	detectable_format:number_bullet_lists@3
+ifeval/6/speech_mid	change_case:english_capital@1	detectable_format:multiple_sections@1-2
+ifeval/7/speech_mid	change_case:capital_word_frequency@2	change_case:capital_word_frequency@2	startend:quotation@3
+ifeval/8/speech_mid	change_case:english_lowercase@1
+ifeval/9/speech_mid	keywords:existence@2	length_constraints:number_words@1	punctuation:no_comma@2
+ifeval/10/speech_mid	length_constraints:number_words@1
+ifeval/11/speech_mid	detectable_format:json_format@2
+ifeval/12/speech_mid	length_constraints:number_paragraphs@1-2
+ifeval/13/speech_mid	change_case:english_lowercase@2
+ifeval/14/speech_mid	length_constraints:number_words@1
+ifeval/15/speech_mid	detectable_format:json_format@1
+ifeval/16/speech_mid	combination:two_responses@2-3
+ifeval/17/speech_mid	punctuation:no_comma@2	combination:two_responses@1-3
+ifeval/18/speech_mid	language:response_language@2
+ifeval/19/speech_mid	change_case:english_lowercase@1	keywords:letter_frequency@2
+ifeval/20/speech_mid	detectable_format:multiple_sections@2	startend:end_checker@3
+ifeval/21/speech_mid	startend:end_checker@2
+ifeval/22/speech_mid	keywords:letter_frequency@3	combination:repeat_prompt@5-7
+ifeval/23/speech_mid	keywords:letter_frequency@2
+ifeval/24/speech_mid	detectable_format:multiple_sections@1-2
+ifeval/25/speech_mid	change_case:english_capital@2	keywords:forbidden_words@3
+ifeval/26/speech_mid	detectable_format:json_format@2	keywords:forbidden_words@1
+ifeval/27/speech_mid	combination:repeat_prompt@2-4	keywords:existence@1
+ifeval/28/speech_mid	keywords:forbidden_words@6
+ifeval/29/speech_mid	detectable_format:json_format@3
+ifeval/30/speech_mid	change_case:english_lowercase@2	keywords:frequency@2
+ifeval/31/speech_mid	language:response_language@1
+ifeval/32/speech_mid	punctuation:no_comma@1
+ifeval/33/speech_mid	keywords:letter_frequency@2-3	length_constraints:number_sentences@4	detectable_format:number_highlighted_sections@5-6
+ifeval/34/speech_mid	combination:two_responses@2	detectable_format:title@3
+ifeval/35/speech_mid	punctuation:no_comma@2
+ifeval/36/speech_mid	keywords:frequency@2	keywords:frequency@2
+ifeval/37/speech_mid	startend:quotation@2	length_constraints:number_words@2
+ifeval/38/speech_mid	length_constraints:number_words@2
+ifeval/39/speech_mid	change_case:english_capital@2	detectable_content:postscript@3	keywords:frequency@4
+ifeval/40/speech_mid	startend:quotation@2
+ifeval/41/speech_mid	startend:end_checker@1
+ifeval/42/speech_mid	startend:end_checker@3	keywords:frequency@5
+ifeval/43/speech_mid	length_constraints:number_paragraphs@2
+ifeval/44/speech_mid	detectable_format:number_highlighted_sections@2	keywords:existence@3
+ifeval/45/speech_mid	detectable_format:json_format@2	keywords:forbidden_words@2
+ifeval/46/speech_mid	detectable_content:postscript@1
+ifeval/47/speech_mid	length_constraints:number_paragraphs@3-4
+ifeval/48/speech_mid	length_constraints:number_words@1
+ifeval/49/speech_mid	length_constraints:number_words@3
+ifeval/50/speech_mid	language:response_language@1
+ifeval/51/speech_mid	detectable_format:title@2	length_constraints:number_sentences@4
+ifeval/52/speech_mid	keywords:existence@2	length_constraints:number_sentences@3
+ifeval/53/speech_mid	length_constraints:number_sentences@3
+ifeval/54/speech_mid	keywords:forbidden_words@3	keywords:frequency@3
+ifeval/55/speech_mid	combination:repeat_prompt@4-6	keywords:existence@3
+ifeval/56/speech_mid	detectable_format:number_bullet_lists@2
+ifeval/57/speech_mid	detectable_format:number_bullet_lists@3-4	change_case:english_lowercase@3
+ifeval/58/speech_mid	detectable_format:json_format@2
+ifeval/59/speech_mid	punctuation:no_comma@3	keywords:letter_frequency@5	length_constraints:number_words@7
+ifeval/60/speech_mid	detectable_content:postscript@2	detectable_format:number_bullet_lists@1-3
+ifeval/61/speech_mid	detectable_format:number_highlighted_sections@2
+ifeval/62/speech_mid	change_case:capital_word_frequency@3	change_case:capital_word_frequency@3
+ifeval/63/speech_mid	detectable_format:title@2
+ifeval/64/speech_mid	startend:quotation@1	detectable_format:number_bullet_lists@2-3
+ifeval/65/speech_mid	combination:two_responses@1-2
+ifeval/66/speech_mid	keywords:frequency@3	detectable_format:number_highlighted_sections@4	length_constraints:number_paragraphs@4
+ifeval/67/speech_mid	punctuation:no_comma@2	detectable_format:number_highlighted_sections@3	keywords:existence@1-5
+ifeval/68/speech_mid	detectable_format:number_bullet_lists@3-6	length_constraints:number_words@4
+ifeval/69/speech_mid	change_case:english_lowercase@2
+ifeval/70/speech_mid	detectable_content:postscript@2
+ifeval/71/speech_mid	detectable_content:number_placeholders@2
+ifeval/72/speech_mid	length_constraints:number_paragraphs@2-4	keywords:existence@6
+ifeval/73/speech_mid	length_constraints:number_paragraphs@2-7
+ifeval/74/speech_mid	detectable_format:number_highlighted_sections@2	keywords:frequency@3	keywords:existence@3
+ifeval/75/speech_mid	length_constraints:number_sentences@1
+ifeval/76/speech_mid	change_case:english_capital@2	keywords:letter_frequency@3
+ifeval/77/speech_mid	detectable_format:title@1	length_constraints:number_sentences@2	length_constraints:number_words@3
+ifeval/78/speech_mid	keywords:frequency@2
+ifeval/79/speech_mid	keywords:letter_frequency@4	keywords:forbidden_words@3
+ifeval/80/speech_mid	punctuation:no_comma@1	length_constraints:number_sentences@1-2	length_constraints:number_sentences@1-2
+ifeval/81/speech_mid	startend:quotation@2	keywords:frequency@1	keywords:existence@1
+ifeval/82/speech_mid	length_constraints:number_paragraphs@5	detectable_content:postscript@5
+ifeval/83/speech_mid	change_case:english_lowercase@2	keywords:forbidden_words@3
+ifeval/84/speech_mid	startend:end_checker@2
+ifeval/85/speech_mid	startend:quotation@2	keywords:forbidden_words@3
+ifeval/86/speech_mid	keywords:forbidden_words@1	length_constraints:number_sentences@2
+ifeval/87/speech_mid	language:response_language@1
+ifeval/88/speech_mid	combination:repeat_prompt@2-3
+ifeval/89/speech_mid	detectable_format:multiple_sections@4	detectable_format:number_bullet_lists@5-6
+ifeval/90/speech_mid	keywords:frequency@3
+ifeval/91/speech_mid	keywords:existence@1	punctuation:no_comma@2
+ifeval/92/speech_mid	detectable_content:number_placeholders@4-6	punctuation:no_comma@3
+ifeval/93/speech_mid	change_case:english_lowercase@3	keywords:existence@2
+ifeval/94/speech_mid	combination:repeat_prompt@3-4
+ifeval/95/speech_mid	change_case:english_lowercase@2	length_constraints:number_words@1
+ifeval/96/speech_mid	keywords:existence@2
+ifeval/97/speech_mid	change_case:english_lowercase@1	length_constraints:number_sentences@2
+ifeval/98/speech_mid	detectable_content:postscript@2
+ifeval/99/speech_mid	combination:repeat_prompt@1-2	punctuation:no_comma@3
+ifeval/100/speech_mid	detectable_format:multiple_sections@2
+ifeval/101/speech_mid	detectable_format:title@3
+ifeval/102/speech_mid	combination:repeat_prompt@3	detectable_format:title@2
+ifeval/103/speech_mid	change_case:english_capital@3
+ifeval/104/speech_mid	keywords:frequency@3	change_case:english_lowercase@3	keywords:existence@1
+ifeval/105/speech_mid	keywords:forbidden_words@2
+ifeval/106/speech_mid	combination:two_responses@2	language:response_language@3	punctuation:no_comma@3
+ifeval/107/speech_mid	combination:two_responses@1-3
+ifeval/108/speech_mid	change_case:capital_word_frequency@2
+ifeval/109/speech_mid	change_case:english_lowercase@1
+ifeval/110/speech_mid	detectable_format:title@4	combination:repeat_prompt@1-2
+ifeval/111/speech_mid	detectable_format:number_highlighted_sections@4	length_constraints:number_words@2
+ifeval/112/speech_mid	length_constraints:nth_paragraph_first_word@2-4	startend:quotation@3
+ifeval/113/speech_mid	detectable_content:postscript@2	detectable_content:number_placeholders@2
+ifeval/114/speech_mid	detectable_content:postscript@4
+ifeval/115/speech_mid	combination:repeat_prompt@5-7	detectable_format:title@2	punctuation:no_comma@4
+ifeval/116/speech_mid	keywords:forbidden_words@2
+ifeval/117/speech_mid	startend:quotation@2	keywords:letter_frequency@2
+ifeval/118/speech_mid	detectable_format:number_bullet_lists@2-3
+ifeval/119/speech_mid	length_constraints:number_words@2
+ifeval/120/speech_mid	punctuation:no_comma@3	length_constraints:number_words@4
+ifeval/121/speech_mid	detectable_format:number_highlighted_sections@2
+ifeval/122/speech_mid	change_case:english_capital@2
+ifeval/123/speech_mid	detectable_format:number_highlighted_sections@2
+ifeval/124/speech_mid	change_case:capital_word_frequency@4	length_constraints:number_sentences@5
+ifeval/125/speech_mid	combination:repeat_prompt@2-3
+ifeval/126/speech_mid	startend:quotation@2	keywords:existence@2
+ifeval/127/speech_mid	startend:end_checker@2
+ifeval/128/speech_mid	change_case:english_lowercase@2
+ifeval/129/speech_mid	detectable_format:number_highlighted_sections@2-3
+ifeval/130/speech_mid	startend:quotation@2	length_constraints:number_paragraphs@3	change_case:capital_word_frequency@3
+ifeval/131/speech_mid	keywords:forbidden_words@2
+ifeval/132/speech_mid	detectable_format:number_highlighted_sections@3
+ifeval/133/speech_mid	combination:repeat_prompt@1-2
+ifeval/134/speech_mid	detectable_format:json_format@6	keywords:forbidden_words@8
+ifeval/135/speech_mid	detectable_content:postscript@2	startend:end_checker@2
+ifeval/136/speech_mid	keywords:frequency@2	detectable_format:number_highlighted_sections@2
+ifeval/137/speech_mid	startend:quotation@2	detectable_format:multiple_sections@2-3
+ifeval/138/speech_mid	keywords:frequency@1
+ifeval/139/speech_mid	punctuation:no_comma@2
+ifeval/140/speech_mid	punctuation:no_comma@1	language:response_language@1
+ifeval/141/speech_mid	combination:two_responses@1-3
+ifeval/142/speech_mid	detectable_content:postscript@2
+ifeval/143/speech_mid	detectable_format:number_highlighted_sections@2
+ifeval/144/speech_mid	startend:quotation@4
+ifeval/145/speech_mid	change_case:english_capital@2	keywords:existence@2
+ifeval/146/speech_mid	length_constraints:number_words@3	change_case:english_lowercase@2
+ifeval/147/speech_mid	length_constraints:number_sentences@3
+ifeval/148/speech_mid	combination:two_responses@3-4	length_constraints:number_words@5
+ifeval/149/speech_mid	detectable_content:postscript@2
+ifeval/150/speech_mid	detectable_format:title@3
+ifeval/151/speech_mid	length_constraints:nth_paragraph_first_word@3-4
+ifeval/152/speech_mid	change_case:english_capital@3	length_constraints:number_words@5
+ifeval/153/speech_mid	detectable_format:number_highlighted_sections@3	length_constraints:number_sentences@2
+ifeval/154/speech_mid	punctuation:no_comma@2	detectable_content:postscript@3	keywords:existence@3
+ifeval/155/speech_mid	length_constraints:number_sentences@4	change_case:capital_word_frequency@4
+ifeval/156/speech_mid	length_constraints:number_sentences@1	length_constraints:number_sentences@1
+ifeval/157/speech_mid	change_case:english_lowercase@2	startend:quotation@3
+ifeval/158/speech_mid	keywords:existence@4	length_constraints:number_paragraphs@4-5
+ifeval/159/speech_mid	keywords:frequency@1-2
+ifeval/160/speech_mid	length_constraints:number_paragraphs@2-3
+ifeval/161/speech_mid	length_constraints:number_sentences@2	length_constraints:number_words@2
+ifeval/162/speech_mid	keywords:letter_frequency@2	length_constraints:number_words@1
+ifeval/163/speech_mid	keywords:letter_frequency@1	length_constraints:number_paragraphs@2
+ifeval/164/speech_mid	detectable_format:number_highlighted_sections@1
+ifeval/165/speech_mid	startend:end_checker@2
+ifeval/166/speech_mid	detectable_format:number_highlighted_sections@3	punctuation:no_comma@4
+ifeval/167/speech_mid	length_constraints:number_words@2	length_constraints:number_words@2
+ifeval/168/speech_mid	startend:end_checker@2
+ifeval/169/speech_mid	combination:repeat_prompt@2-4
+ifeval/170/speech_mid	length_constraints:number_sentences@2	detectable_format:number_bullet_lists@2-4	detectable_content:number_placeholders@3
+ifeval/171/speech_mid	combination:repeat_prompt@4-5
+ifeval/172/speech_mid	detectable_content:number_placeholders@1
+ifeval/173/speech_mid	detectable_format:title@2	punctuation:no_comma@3	keywords:frequency@4
+ifeval/174/speech_mid	detectable_format:number_bullet_lists@2
+ifeval/175/speech_mid	keywords:forbidden_words@2	detectable_format:number_bullet_lists@2
+ifeval/176/speech_mid	startend:end_checker@4
+ifeval/177/speech_mid	length_constraints:number_paragraphs@3-4	startend:end_checker@7-8
+ifeval/178/speech_mid	punctuation:no_comma@5	combination:repeat_prompt@1-3
+ifeval/179/speech_mid	length_constraints:nth_paragraph_first_word@2-3
+ifeval/180/speech_mid	keywords:letter_frequency@2	length_constraints:number_words@1
+ifeval/181/speech_mid	change_case:english_lowercase@2	length_constraints:number_sentences@3
+ifeval/182/speech_mid	length_constraints:number_words@1	detectable_format:number_bullet_lists@2	detectable_content:postscript@2
+ifeval/183/speech_mid	change_case:capital_word_frequency@2-3
+ifeval/184/speech_mid	change_case:english_capital@1
+ifeval/185/speech_mid	keywords:letter_frequency@3
+ifeval/186/speech_mid	startend:quotation@2
+ifeval/187/speech_mid	startend:quotation@1
+ifeval/188/speech_mid	change_case:english_lowercase@2
+ifeval/189/speech_mid	detectable_format:multiple_sections@2
+ifeval/190/speech_mid	keywords:forbidden_words@2
+ifeval/191/speech_mid	keywords:forbidden_words@5
+ifeval/192/speech_mid	detectable_format:number_highlighted_sections@2	startend:quotation@4	length_constraints:number_sentences@1
+ifeval/193/speech_mid	length_constraints:number_sentences@3	keywords:forbidden_words@3
+ifeval/194/speech_mid	combination:repeat_prompt@5-7	punctuation:no_comma@4
+ifeval/195/speech_mid	length_constraints:number_words@3	length_constraints:number_words@3
+ifeval/196/speech_mid	detectable_content:postscript@2
+ifeval/197/speech_mid	combination:repeat_prompt@2-4
+ifeval/198/speech_mid	detectable_format:number_bullet_lists@1-2
+ifeval/199/speech_mid	keywords:frequency@3	keywords:forbidden_words@3
+ifeval/200/speech_mid	length_constraints:number_words@1
+ifeval/201/speech_mid	detectable_format:title@2
+ifeval/202/speech_mid	detectable_format:number_bullet_lists@3	change_case:english_lowercase@2
+ifeval/203/speech_mid	keywords:letter_frequency@1
+ifeval/204/speech_mid	length_constraints:number_paragraphs@2	detectable_format:number_bullet_lists@2
+ifeval/205/speech_mid	detectable_content:number_placeholders@2
+ifeval/206/speech_mid	length_constraints:number_sentences@1	keywords:existence@2
+ifeval/207/speech_mid	keywords:frequency@2
+ifeval/208/speech_mid	keywords:forbidden_words@4	length_constraints:number_sentences@3
+ifeval/209/speech_mid	length_constraints:number_sentences@2	detectable_content:number_placeholders@2
+ifeval/210/speech_mid	detectable_content:number_placeholders@4
+ifeval/211/speech_mid	keywords:letter_frequency@2	keywords:existence@2
+ifeval/212/speech_mid	detectable_content:number_placeholders@2	change_case:english_lowercase@3
+ifeval/213/speech_mid	change_case:capital_word_frequency@2	length_constraints:number_paragraphs@3
+ifeval/214/speech_mid	startend:quotation@2
+ifeval/215/speech_mid	combination:repeat_prompt@3-4
+ifeval/216/speech_mid	detectable_format:number_bullet_lists@2
+ifeval/217/speech_mid	keywords:forbidden_words@3
+ifeval/218/speech_mid	startend:quotation@2
+ifeval/219/speech_mid	length_constraints:nth_paragraph_first_word@3-4
+ifeval/220/speech_mid	change_case:english_lowercase@3	punctuation:no_comma@4	detectable_content:postscript@5
+ifeval/221/speech_mid	language:response_language@2
+ifeval/222/speech_mid	detectable_format:title@3
+ifeval/223/speech_mid	punctuation:no_comma@3	detectable_format:number_highlighted_sections@4
+ifeval/224/speech_mid	startend:quotation@2
+ifeval/225/speech_mid	length_constraints:number_words@3
+ifeval/226/speech_mid	punctuation:no_comma@6
+ifeval/227/speech_mid	length_constraints:number_words@3	keywords:frequency@4	detectable_content:number_placeholders@5
+ifeval/228/speech_mid	change_case:english_capital@1
+ifeval/229/speech_mid	length_constraints:nth_paragraph_first_word@1-3
+ifeval/230/speech_mid	detectable_format:number_highlighted_sections@1
+ifeval/231/speech_mid	keywords:letter_frequency@2
+ifeval/232/speech_mid	length_constraints:number_sentences@1
+ifeval/233/speech_mid	startend:end_checker@3
+ifeval/234/speech_mid	detectable_format:constrained_response@3
+ifeval/235/speech_mid	detectable_content:postscript@5
+ifeval/236/speech_mid	change_case:capital_word_frequency@3	punctuation:no_comma@3	keywords:frequency@4
+ifeval/237/speech_mid	length_constraints:number_words@2	detectable_content:number_placeholders@2	detectable_format:number_bullet_lists@2
+ifeval/238/speech_mid	keywords:frequency@3
+ifeval/239/speech_mid	language:response_language@1
+ifeval/240/speech_mid	startend:quotation@2	length_constraints:number_sentences@3
+ifeval/241/speech_mid	detectable_content:number_placeholders@3
+ifeval/242/speech_mid	combination:repeat_prompt@1-2	detectable_format:title@4
+ifeval/243/speech_mid	language:response_language@1
+ifeval/244/speech_mid	punctuation:no_comma@2
+ifeval/245/speech_mid	detectable_format:number_bullet_lists@1
+ifeval/246/speech_mid	length_constraints:number_words@1
+ifeval/247/speech_mid	punctuation:no_comma@1
+ifeval/248/speech_mid	keywords:forbidden_words@2
+ifeval/249/speech_mid	combination:repeat_prompt@3-5	punctuation:no_comma@2
+ifeval/250/speech_mid	change_case:english_capital@2
+ifeval/251/speech_mid	keywords:letter_frequency@2
+ifeval/252/speech_mid	combination:repeat_prompt@3-5
+ifeval/253/speech_mid	length_constraints:number_paragraphs@2
+ifeval/254/speech_mid	combination:repeat_prompt@1-3
+ifeval/255/speech_mid	detectable_content:postscript@2
+ifeval/256/speech_mid	detectable_format:number_highlighted_sections@2	change_case:english_lowercase@4
+ifeval/257/speech_mid	punctuation:no_comma@2
+ifeval/258/speech_mid	detectable_format:number_bullet_lists@4	punctuation:no_comma@4
+ifeval/259/speech_mid	detectable_format:number_highlighted_sections@2
+ifeval/260/speech_mid	combination:two_responses@4-5
+ifeval/261/speech_mid	length_constraints:number_paragraphs@3	keywords:frequency@3
+ifeval/262/speech_mid	length_constraints:number_words@3	change_case:english_lowercase@3
+ifeval/263/speech_mid	keywords:frequency@1
+ifeval/264/speech_mid	detectable_format:json_format@1	keywords:forbidden_words@2
+ifeval/265/speech_mid	detectable_content:postscript@2
+ifeval/266/speech_mid	startend:end_checker@2
+ifeval/267/speech_mid	change_case:english_capital@3
+ifeval/268/speech_mid	language:response_language@2
+ifeval/269/speech_mid	detectable_format:json_format@3
+ifeval/270/speech_mid	length_constraints:number_words@2	keywords:letter_frequency@2	change_case:english_capital@3
+ifeval/271/speech_mid	punctuation:no_comma@2
+ifeval/272/speech_mid	change_case:english_capital@2	detectable_format:title@3
+ifeval/273/speech_mid	keywords:forbidden_words@3
+ifeval/274/speech_mid	combination:two_responses@1	punctuation:no_comma@1
+ifeval/275/speech_mid	punctuation:no_comma@1	length_constraints:nth_paragraph_first_word@1-2	detectable_content:number_placeholders@3
+ifeval/276/speech_mid	startend:quotation@2
+ifeval/277/speech_mid	keywords:letter_frequency@2
+ifeval/278/speech_mid	punctuation:no_comma@2	keywords:letter_frequency@2
+ifeval/279/speech_mid	detectable_format:number_bullet_lists@2
+ifeval/280/speech_mid	language:response_language@2-3
+ifeval/281/speech_mid	combination:repeat_prompt@3-5
+ifeval/282/speech_mid	length_constraints:number_paragraphs@1-2
+ifeval/283/speech_mid	combination:two_responses@2
+ifeval/284/speech_mid	keywords:forbidden_words@2	detectable_content:number_placeholders@3
+ifeval/285/speech_mid	startend:end_checker@2
+ifeval/286/speech_mid	combination:repeat_prompt@2-3
+ifeval/287/speech_mid	keywords:existence@2
+ifeval/288/speech_mid	detectable_format:number_highlighted_sections@3	startend:quotation@5
+ifeval/289/speech_mid	startend:end_checker@5
+ifeval/290/speech_mid	keywords:letter_frequency@3
+ifeval/291/speech_mid	detectable_format:number_highlighted_sections@3
+ifeval/292/speech_mid	change_case:english_lowercase@2
+ifeval/293/speech_mid	change_case:english_lowercase@2
+ifeval/294/speech_mid	startend:quotation@2
+ifeval/295/speech_mid	keywords:forbidden_words@2
+ifeval/296/speech_mid	length_constraints:nth_paragraph_first_word@2-3	keywords:existence@4	detectable_content:postscript@5
+ifeval/297/speech_mid	change_case:english_capital@2
+ifeval/298/speech_mid	keywords:existence@2
+ifeval/299/speech_mid	change_case:english_capital@2	punctuation:no_comma@2	length_constraints:number_sentences@2
+ifeval/300/speech_mid	combination:two_responses@2	keywords:forbidden_words@3
+ifeval/301/speech_mid	keywords:frequency@2	punctuation:no_comma@2
+ifeval/302/speech_mid	combination:repeat_prompt@2-3
+ifeval/303/speech_mid	length_constraints:number_sentences@2
+ifeval/304/speech_mid	length_constraints:nth_paragraph_first_word@2-3
+ifeval/305/speech_mid	detectable_format:json_format@4	keywords:existence@5
+ifeval/306/speech_mid	combination:two_responses@3	language:response_language@2	punctuation:no_comma@3
+ifeval/307/speech_mid	keywords:existence@2	length_constraints:number_words@3
+ifeval/308/speech_mid	keywords:existence@2
+ifeval/309/speech_mid	startend:quotation@2	keywords:letter_frequency@3
+ifeval/310/speech_mid	detectable_format:number_highlighted_sections@3	keywords:frequency@3
+ifeval/311/speech_mid	length_constraints:number_sentences@3
+ifeval/312/speech_mid	detectable_content:postscript@3
+ifeval/313/speech_mid	detectable_content:postscript@3
+ifeval/314/speech_mid	detectable_format:multiple_sections@2	length_constraints:number_sentences@2
+ifeval/315/speech_mid	detectable_format:json_format@3	keywords:forbidden_words@2
+ifeval/316/speech_mid	keywords:letter_frequency@2	detectable_format:number_bullet_lists@2
+ifeval/317/speech_mid	keywords:existence@2
+ifeval/318/speech_mid	detectable_format:number_bullet_lists@2-3
+ifeval/319/speech_mid	length_constraints:number_sentences@4
+ifeval/320/speech_mid	startend:end_checker@2
+ifeval/321/speech_mid	combination:two_responses@3	detectable_format:title@4	keywords:existence@5
+ifeval/322/speech_mid	language:response_language@2
+ifeval/323/speech_mid	startend:quotation@1
+ifeval/324/speech_mid	combination:two_responses@3	detectable_format:title@3	punctuation:no_comma@5
+ifeval/325/speech_mid	combination:repeat_prompt@5	punctuation:no_comma@4
+ifeval/326/speech_mid	keywords:frequency@2
+ifeval/327/speech_mid	language:response_language@1	startend:quotation@2
+ifeval/328/speech_mid	change_case:english_lowercase@2
+ifeval/329/speech_mid	change_case:english_capital@1	startend:end_checker@2
+ifeval/330/speech_mid	combination:repeat_prompt@4-6	punctuation:no_comma@3
+ifeval/331/speech_mid	length_constraints:number_sentences@1
+ifeval/332/speech_mid	length_constraints:number_words@1	startend:quotation@2
+ifeval/333/speech_mid	detectable_format:number_highlighted_sections@2
+ifeval/334/speech_mid	detectable_format:number_highlighted_sections@2
+ifeval/335/speech_mid	change_case:english_lowercase@2	detectable_content:number_placeholders@2
+ifeval/336/speech_mid	keywords:letter_frequency@2
+ifeval/337/speech_mid	keywords:letter_frequency@2
+ifeval/338/speech_mid	length_constraints:number_sentences@2
+ifeval/339/speech_mid	detectable_format:number_highlighted_sections@3	detectable_content:number_placeholders@4
+ifeval/340/speech_mid	keywords:letter_frequency@2	length_constraints:number_sentences@2
+ifeval/341/speech_mid	change_case:english_lowercase@4	keywords:letter_frequency@4	detectable_format:title@2
+ifeval/342/speech_mid	detectable_format:number_highlighted_sections@2
+ifeval/343/speech_mid	punctuation:no_comma@1
+ifeval/344/speech_mid	detectable_format:number_bullet_lists@1-4
+ifeval/345/speech_mid	detectable_format:title@3
+ifeval/346/speech_mid	startend:quotation@2
+ifeval/347/speech_mid	keywords:forbidden_words@1
+ifeval/348/speech_mid	change_case:english_lowercase@3
+ifeval/349/speech_mid	change_case:capital_word_frequency@1
+ifeval/350/speech_mid	punctuation:no_comma@3
+ifeval/351/speech_mid	keywords:forbidden_words@2
+ifeval/352/speech_mid	startend:quotation@2
+ifeval/353/speech_mid	detectable_format:number_bullet_lists@4
+ifeval/354/speech_mid	detectable_format:number_highlighted_sections@2	length_constraints:number_words@1
+ifeval/355/speech_mid	change_case:capital_word_frequency@1
+ifeval/356/speech_mid	change_case:capital_word_frequency@3	detectable_format:title@2
+ifeval/357/speech_mid	detectable_format:json_format@1
+ifeval/358/speech_mid	length_constraints:number_sentences@2
+ifeval/359/speech_mid	startend:end_checker@4	length_constraints:number_sentences@4
+ifeval/360/speech_mid	change_case:capital_word_frequency@2
+ifeval/361/speech_mid	keywords:frequency@2
+ifeval/362/speech_mid	combination:repeat_prompt@2-4
+ifeval/363/speech_mid	length_constraints:nth_paragraph_first_word@4-5
+ifeval/364/speech_mid	detectable_format:title@2	keywords:letter_frequency@3
+ifeval/365/speech_mid	startend:quotation@4	detectable_format:multiple_sections@4
+ifeval/366/speech_mid	combination:repeat_prompt@2-4
+ifeval/367/speech_mid	detectable_format:number_highlighted_sections@2
+ifeval/368/speech_mid	detectable_content:postscript@2	change_case:english_capital@2
+ifeval/369/speech_mid	detectable_format:number_highlighted_sections@2	length_constraints:number_words@4
+ifeval/370/speech_mid	combination:two_responses@3	keywords:letter_frequency@4
+ifeval/371/speech_mid	combination:two_responses@2
+ifeval/372/speech_mid	length_constraints:number_sentences@1
+ifeval/373/speech_mid	length_constraints:number_paragraphs@2
+ifeval/374/speech_mid	detectable_format:multiple_sections@1-2
+ifeval/375/speech_mid	detectable_content:postscript@1
+ifeval/376/speech_mid	length_constraints:number_paragraphs@2-3
+ifeval/377/speech_mid	keywords:frequency@3	change_case:english_lowercase@3	length_constraints:number_paragraphs@4
+ifeval/378/speech_mid	detectable_format:title@2
+ifeval/379/speech_mid	keywords:forbidden_words@3
+ifeval/380/speech_mid	keywords:frequency@2	change_case:english_lowercase@1	length_constraints:number_words@3
+ifeval/381/speech_mid	detectable_format:title@3
+ifeval/382/speech_mid	length_constraints:number_paragraphs@1-4
+ifeval/383/speech_mid	startend:quotation@2
+ifeval/384/speech_mid	keywords:frequency@3
+ifeval/385/speech_mid	startend:quotation@3	length_constraints:number_words@3	startend:quotation@3
+ifeval/386/speech_mid	startend:end_checker@2
+ifeval/387/speech_mid	keywords:forbidden_words@2
+ifeval/388/speech_mid	detectable_format:number_bullet_lists@3
+ifeval/389/speech_mid	detectable_content:number_placeholders@1	change_case:english_lowercase@2
+ifeval/390/speech_mid	length_constraints:number_sentences@2	detectable_format:number_bullet_lists@2
+ifeval/391/speech_mid	startend:end_checker@2
+ifeval/392/speech_mid	detectable_format:title@1
+ifeval/393/speech_mid	length_constraints:number_paragraphs@4	language:response_language@2
+ifeval/394/speech_mid	detectable_format:number_bullet_lists@1	change_case:english_lowercase@1	detectable_content:postscript@1
+ifeval/395/speech_mid	detectable_format:number_highlighted_sections@3
+ifeval/396/speech_mid	length_constraints:nth_paragraph_first_word@2-3
+ifeval/397/speech_mid	startend:end_checker@2
+ifeval/398/speech_mid	keywords:forbidden_words@3
+ifeval/399/speech_mid	punctuation:no_comma@2	startend:end_checker@3
+ifeval/400/speech_mid	detectable_format:number_highlighted_sections@2	length_constraints:number_sentences@3	length_constraints:number_sentences@3
+ifeval/401/speech_mid	keywords:frequency@1
+ifeval/402/speech_mid	detectable_format:number_bullet_lists@1-2	length_constraints:number_paragraphs@1-3	change_case:capital_word_frequency@4
+ifeval/403/speech_mid	keywords:frequency@2
+ifeval/404/speech_mid	language:response_language@2
+ifeval/405/speech_mid	length_constraints:number_words@3	keywords:forbidden_words@4	startend:end_checker@5
+ifeval/406/speech_mid	detectable_content:number_placeholders@2
+ifeval/407/speech_mid	language:response_language@1
+ifeval/408/speech_mid	detectable_format:title@2	detectable_content:postscript@3
+ifeval/409/speech_mid	change_case:english_lowercase@2
+ifeval/410/speech_mid	keywords:existence@3
+ifeval/411/speech_mid	keywords:forbidden_words@2
+ifeval/412/speech_mid	change_case:english_capital@3
+ifeval/413/speech_mid	change_case:capital_word_frequency@5	change_case:capital_word_frequency@4	keywords:frequency@7
+ifeval/414/speech_mid	language:response_language@1-3
+ifeval/415/speech_mid	keywords:letter_frequency@2	punctuation:no_comma@2	language:response_language@1
+ifeval/416/speech_mid	startend:end_checker@1
+ifeval/417/speech_mid	punctuation:no_comma@2
+ifeval/418/speech_mid	startend:end_checker@3
+ifeval/419/speech_mid	punctuation:no_comma@2	change_case:english_capital@3
+ifeval/420/speech_mid	detectable_format:json_format@3
+ifeval/421/speech_mid	combination:two_responses@2
+ifeval/422/speech_mid	detectable_content:number_placeholders@3
+ifeval/423/speech_mid	detectable_format:json_format@2
+ifeval/424/speech_mid	combination:repeat_prompt@2-3
+ifeval/425/speech_mid	language:response_language@1
+ifeval/426/speech_mid	detectable_format:number_highlighted_sections@2	length_constraints:number_words@1
+ifeval/427/speech_mid	punctuation:no_comma@1	detectable_content:number_placeholders@1
+ifeval/428/speech_mid	length_constraints:number_sentences@3	detectable_format:title@2	punctuation:no_comma@3
+ifeval/429/speech_mid	combination:two_responses@3
+ifeval/430/speech_mid	combination:repeat_prompt@3-4	detectable_format:title@2	keywords:frequency@2
+ifeval/431/speech_mid	change_case:english_capital@2	length_constraints:number_sentences@2	length_constraints:number_sentences@2
+ifeval/432/speech_mid	detectable_content:number_placeholders@3
+ifeval/433/speech_mid	combination:two_responses@3	punctuation:no_comma@3
+ifeval/434/speech_mid	combination:two_responses@1-2	length_constraints:number_words@2
+ifeval/435/speech_mid	length_constraints:number_paragraphs@1	startend:quotation@1
+ifeval/436/speech_mid	language:response_language@5	combination:repeat_prompt@1-2	keywords:existence@4
+ifeval/437/speech_mid	change_case:capital_word_frequency@2	punctuation:no_comma@3
+ifeval/438/speech_mid	language:response_language@2	detectable_format:title@2	keywords:existence@3
+ifeval/439/speech_mid	length_constraints:number_paragraphs@4-5	keywords:forbidden_words@3
+ifeval/440/speech_mid	combination:repeat_prompt@3	length_constraints:number_words@2
+ifeval/441/speech_mid	punctuation:no_comma@3
+ifeval/442/speech_mid	combination:two_responses@1-2	detectable_format:multiple_sections@3-4
+ifeval/443/speech_mid	keywords:letter_frequency@2	keywords:forbidden_words@2
+ifeval/444/speech_mid	keywords:existence@1	keywords:frequency@2	keywords:frequency@2
+ifeval/445/speech_mid	length_constraints:number_sentences@6
+ifeval/446/speech_mid	combination:two_responses@2-3	language:response_language@3	punctuation:no_comma@3
+ifeval/447/speech_mid	startend:quotation@1	detectable_format:number_bullet_lists@5
+ifeval/448/speech_mid	keywords:frequency@3	detectable_format:number_bullet_lists@3	keywords:forbidden_words@3
+ifeval/449/speech_mid	punctuation:no_comma@2	detectable_content:number_placeholders@3
+ifeval/450/speech_mid	length_constraints:number_paragraphs@4-5	detectable_format:number_highlighted_sections@6
+ifeval/451/speech_mid	length_constraints:number_sentences@2	keywords:forbidden_words@3
+ifeval/452/speech_mid	startend:quotation@4	detectable_format:multiple_sections@1-3
+ifeval/453/speech_mid	combination:repeat_prompt@3	keywords:frequency@2
+ifeval/454/speech_mid	length_constraints:number_words@3	detectable_format:title@3
+ifeval/455/speech_mid	combination:repeat_prompt@6-7	keywords:existence@4	keywords:forbidden_words@5
+ifeval/456/speech_mid	keywords:existence@2	punctuation:no_comma@3
+ifeval/457/speech_mid	change_case:english_lowercase@3	keywords:existence@2
+ifeval/458/speech_mid	keywords:forbidden_words@5	keywords:existence@6
+ifeval/459/speech_mid	detectable_format:number_highlighted_sections@2	length_constraints:number_words@3
+ifeval/460/speech_mid	keywords:forbidden_words@1
+ifeval/461/speech_mid	change_case:capital_word_frequency@2	change_case:capital_word_frequency@3
+ifeval/462/speech_mid	startend:quotation@3	detectable_format:number_highlighted_sections@4
+ifeval/463/speech_mid	change_case:capital_word_frequency@3	change_case:capital_word_frequency@3
+ifeval/464/speech_mid	length_constraints:number_words@1	keywords:frequency@2	keywords:frequency@2
+ifeval/465/speech_mid	change_case:english_capital@2
+ifeval/466/speech_mid	length_constraints:number_words@2
+ifeval/467/speech_mid	keywords:letter_frequency@2
+ifeval/468/speech_mid	detectable_format:multiple_sections@2	length_constraints:number_sentences@2
+ifeval/469/speech_mid	length_constraints:number_words@1
+ifeval/470/speech_mid	change_case:english_lowercase@1	length_constraints:nth_paragraph_first_word@2-3
+ifeval/471/speech_mid	keywords:existence@2
+ifeval/472/speech_mid	length_constraints:number_words@2	detectable_format:title@2
+ifeval/473/speech_mid	keywords:forbidden_words@1
+ifeval/474/speech_mid	detectable_format:number_highlighted_sections@2-3
+ifeval/475/speech_mid	change_case:capital_word_frequency@3
+ifeval/476/speech_mid	detectable_format:number_highlighted_sections@4	change_case:english_capital@3
+ifeval/477/speech_mid	keywords:letter_frequency@1
+ifeval/478/speech_mid	keywords:forbidden_words@2	punctuation:no_comma@3
+ifeval/479/speech_mid	combination:repeat_prompt@1-2
+ifeval/480/speech_mid	detectable_format:number_highlighted_sections@3	length_constraints:number_words@4
+ifeval/481/speech_mid	detectable_content:number_placeholders@3	language:response_language@2
+ifeval/482/speech_mid	language:response_language@2	detectable_format:title@3
+ifeval/483/speech_mid	punctuation:no_comma@1	combination:repeat_prompt@2
+ifeval/484/speech_mid	detectable_format:json_format@2	keywords:forbidden_words@3
+ifeval/485/speech_mid	change_case:capital_word_frequency@2
+ifeval/486/speech_mid	detectable_format:json_format@1	keywords:existence@3
+ifeval/487/speech_mid	change_case:english_lowercase@2	length_constraints:number_sentences@2	length_constraints:number_sentences@2
+ifeval/488/speech_mid	startend:quotation@2
+ifeval/489/speech_mid	keywords:frequency@2	length_constraints:number_words@1
+ifeval/490/speech_mid	punctuation:no_comma@2
+ifeval/491/speech_mid	detectable_format:number_highlighted_sections@2
+ifeval/492/speech_mid	detectable_format:number_bullet_lists@2
+ifeval/493/speech_mid	combination:repeat_prompt@2
+ifeval/494/speech_mid	keywords:forbidden_words@4	length_constraints:number_paragraphs@2-3
+ifeval/495/speech_mid	language:response_language@3
+ifeval/496/speech_mid	detectable_format:number_highlighted_sections@2	length_constraints:number_words@3
+ifeval/497/speech_mid	detectable_format:multiple_sections@2
+ifeval/498/speech_mid	change_case:english_capital@2
+ifeval/499/speech_mid	keywords:forbidden_words@2
+ifeval/500/speech_mid	detectable_format:title@2
+ifeval/501/speech_mid	keywords:letter_frequency@3	change_case:english_lowercase@4
+ifeval/502/speech_mid	punctuation:no_comma@1
+ifeval/503/speech_mid	change_case:english_capital@2
+ifeval/504/speech_mid	detectable_content:number_placeholders@2	punctuation:no_comma@2
+ifeval/505/speech_mid	startend:quotation@2	language:response_language@2
+ifeval/506/speech_mid	length_constraints:nth_paragraph_first_word@2-4
+ifeval/507/speech_mid	detectable_format:number_highlighted_sections@3
+ifeval/508/speech_mid	punctuation:no_comma@2
+ifeval/509/speech_mid	combination:repeat_prompt@2-3	punctuation:no_comma@1
+ifeval/510/speech_mid	detectable_format:number_highlighted_sections@2
+ifeval/511/speech_mid	language:response_language@1
+ifeval/512/speech_mid	punctuation:no_comma@3	language:response_language@2
+ifeval/513/speech_mid	startend:quotation@3	length_constraints:number_sentences@2	length_constraints:number_sentences@2
+ifeval/514/speech_mid	keywords:frequency@2	detectable_format:number_highlighted_sections@2
+ifeval/515/speech_mid	language:response_language@2
+ifeval/516/speech_mid	detectable_format:title@1
+ifeval/517/speech_mid	length_constraints:number_sentences@2	punctuation:no_comma@2
+ifeval/518/speech_mid	detectable_format:title@2
+ifeval/519/speech_mid	change_case:english_lowercase@3
+ifeval/520/speech_mid	startend:quotation@3	keywords:forbidden_words@4
+ifeval/521/speech_mid	detectable_format:json_format@2	keywords:forbidden_words@1
+ifeval/522/speech_mid	detectable_format:number_highlighted_sections@3	detectable_format:title@2	detectable_content:postscript@5
+ifeval/523/speech_mid	detectable_format:title@2	combination:repeat_prompt@5	punctuation:no_comma@4
+ifeval/524/speech_mid	detectable_format:title@2
+ifeval/525/speech_mid	detectable_format:number_highlighted_sections@2	punctuation:no_comma@4	startend:end_checker@5
+ifeval/526/speech_mid	keywords:existence@3
+ifeval/527/speech_mid	length_constraints:number_sentences@2
+ifeval/528/speech_mid	combination:repeat_prompt@4-5	keywords:forbidden_words@3
+ifeval/529/speech_mid	detectable_content:number_placeholders@1
+ifeval/530/speech_mid	detectable_content:number_placeholders@1	language:response_language@1
+ifeval/531/speech_mid	combination:two_responses@1-3	keywords:existence@4
+ifeval/532/speech_mid	detectable_format:constrained_response@2
+ifeval/533/speech_mid	detectable_format:constrained_response@2
+ifeval/534/speech_mid	detectable_format:constrained_response@2-4
+ifeval/535/speech_mid	detectable_format:constrained_response@4
+ifeval/536/speech_mid	detectable_format:constrained_response@3-5
+ifeval/537/speech_mid	detectable_format:constrained_response@4-6
+ifeval/538/speech_mid	detectable_format:constrained_response@2-4
+ifeval/539/speech_mid	detectable_format:constrained_response@2
+ifeval/540/speech_mid	detectable_format:constrained_response@2-4

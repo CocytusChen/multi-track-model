@@ -1,0 +1,76 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rtstream"
+version = "0.1.0"
+description = "Experiment 02 of Multi-Track Model, real-time streaming input"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.optional-dependencies]
+# The two environments have different Transformers and PyTorch versions.
+train = [
+    "datasets==4.2.0",
+    "huggingface-hub==0.36.2",
+    "langdetect==1.0.9",
+    "latex2sympy2-extended==1.10.2",
+    "lm-eval[ifeval]==0.4.13",
+    "math-verify[antlr4_13_2]==0.8.0",
+    "misaki==0.9.4",
+    "nltk==3.10.4",
+    "num2words==0.5.14",
+    "numpy==2.5.4",
+    "peft==0.17.1",
+    "pyarrow==26.0.0",
+    "pytest==9.1.1",
+    "safetensors==0.8.0",
+    "scikit-learn==1.9.1",
+    "scipy==1.18.1",
+    "spacy==3.8.7",
+    "sympy==1.14.0",
+    "tokenizers==0.22.2",
+    "torch==2.8.0+cu128",
+    "transformers==4.57.1",
+]
+vllm = [
+    "datasets==5.1.0",
+    "huggingface-hub==2.3.0",
+    "langdetect==1.0.9",
+    "latex2sympy2-extended==1.10.2",
+    "lm-eval[ifeval]==0.4.13",
+    "math-verify[antlr4_13_2]==0.8.0",
+    "misaki==0.9.4",
+    "nltk==3.10.4",
+    "num2words==0.5.14",
+    "numpy==2.3.5",
+    "pyarrow==26.0.0",
+    "pytest==9.2.0",
+    "safetensors==0.8.0",
+    "scikit-learn==1.9.1",
+    "scipy==1.18.1",
+    "spacy==3.8.7",
+    "sympy==1.14.0",
+    "tokenizers==0.23.3",
+    "torch==2.13.0",
+    "torchaudio==2.11.0",
+    "transformers==5.19.0",
+    "vllm==0.32.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["rtstream*", "smodel*", "analysis*", "frozen", "scripts", "scripts.release", "tasks_lmeval*"]
+exclude = ["rtstream.tests*"]
+
+[tool.setuptools.package-data]
+rtstream = ["*.json", "data/*.json", "demo_scripts/*.json"]
+"analysis.exp02" = ["*.tsv", "data/*.json", "data/*.jsonl", "data/*.txt"]
+frozen = ["*.json", "*.md"]
+scripts = ["*.sh"]
+"scripts.release" = ["*.sh"]
+"tasks_lmeval.ifeval_end" = ["*.yaml"]
+"tasks_lmeval.ifeval_end_think" = ["*.yaml"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

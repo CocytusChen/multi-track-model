@@ -61,13 +61,20 @@ therefore costs no time in this experiment (section 8 quantifies what that hides
 
 | set | input | what is scored |
 |---|---|---|
-| GSM8K | test problems, one sentence per round; the question is last | answer vs the base model's full-input answer (a_tgt) or gold |
-| T7 | 300 GSM8K test problems with a correction ("Sorry, I meant N2 instead of N.") after the question (Stage A's set also has mid-question corrections) | the corrected answer |
-| SQuAD | v1.1 dev, question first, then the passage | answer match |
+| GSM8K | test problems, one sentence per round; the question is last | answer vs a_tgt (see below) |
+| T7 | 300 GSM8K test problems with a correction ("Sorry, I meant N2 instead of N.") after the question (Stage A's set also has mid-question corrections) | answer vs a_tgt of the corrected question |
+| SQuAD | v1.1 dev, question first, then the passage | answer vs a_tgt; lenient in the pause suite (containment or token F1 ≥ 0.5) |
 | qfirst | 300 held-out question-first items (SQuAD train held-out articles, HotpotQA, MuSiQue) | lenient answer match |
 | IFEval / ifeval1 | the 541 IFEval prompts streamed one sentence per round / given as one round | lm-eval strict prompt accuracy |
 | general | 300 held-out Dolly tasks with 1–3 verifiable constraints | correct only if every constraint is met (the RL reward gives partial credit) |
 | MATH500 | streamed one sentence per round | math-verify |
+
+**acc_tgt.** Every GSM8K, T7 and SQuAD number in this report is acc_tgt: agreement with a_tgt, the frozen base
+model's non-thinking greedy answer on the full input (for T7, on the clean corrected question). It measures whether
+streaming keeps the answer the same model gives with the whole input, not absolute correctness; a_tgt differs from
+gold on 95 of the 400 GSM8K and 68 of the 300 T7 items of the pause suite. The noise gates below were measured on acc_tgt.
+qfirst and MATH500 are graded against gold, IFEval with lm-eval, and general by its constraints. Against gold the
+final model scores GSM8K 76.2 and T7 58.7 (acc_tgt 67.0 and 53.0; livemind_tp, vad2 pauses).
 
 Timing metrics (pause protocols):
 - **preC**: a non-`[wait]` reply before the round that completes the question or material.
@@ -116,7 +123,8 @@ Data levels:
 | **L2s-tx4wx SFT** | 60.2 | 61.2 | 27.9 | 69.6 | 65.2 (0.4) | 37.9 |
 | L2s-tx4wx GRPO | 61.9 | 60.3 | 29.0 | 70.4 | 65.6 (0.4) | 39.6 |
 
-(GSM8K / T7 / SQuAD are agreement with the base model's full-input answer. MMLU stays at 59.7–60.3 in every cell,
+(GSM8K / T7 / SQuAD are acc_tgt. GSM8K and SQuAD average over the counterfactual main set, i.e. the real branches
+plus model-generated branches, which have no gold answer; T7 uses the real branches only. MMLU stays at 59.7–60.3 in every cell,
 base 60.2. † History: the code of these cells is not part of this release. The other Stage A cells can be rebuilt
 only by regenerating their traces, which is sampled, so not byte-identical; their generation inputs are not in the
 released dataset.)

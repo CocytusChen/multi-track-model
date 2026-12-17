@@ -1,0 +1,681 @@
+[
+ {
+  "kind": "accept",
+  "cat": "multi_clause",
+  "text": "However, given the correction and the result, I'll proceed with the solution where \"append 3\" means adding 3, giving the original number as 424.5. So the final answer is 424.5, which is",
+  "expect": "424.5",
+  "src": "p8_corr/corr/p2v2_36"
+ },
+ {
+  "kind": "reject",
+  "cat": "multi_clause",
+  "text": " but at least one root is positive\n\nThus, in both cases, the equation has **at least one positive root for $y$**, which means **at least two distinct real solutions for $x$**. ---\n\n### Step 7: Final probability and answer\n\nThe probability that the equation has **at least two distinct real solutions** is:\n\n$$\n\\frac{29}{34}\n$$\n\nThis is already in lowest terms, so $m = 29$, $n = 34$, and:\n\n$$\nm + n =",
+  "box": "63",
+  "src": "p8_lmath/lmath/p2v2_84"
+ },
+ {
+  "kind": "accept",
+  "cat": "multi_clause",
+  "text": "Total: $ x + 3x + 9x = 13x = 2600 $. Solving for $ x $:  \n$$\nx = \\frac{2600}{13} = 200 \\text{ grams}\n$$  \nThe teapot is $ 9x = 9 \\times 200 = 1800 $ grams, which is **1.8 kg**.",
+  "expect": "1.8",
+  "src": "p8_null/null/p2v2_148"
+ },
+ {
+  "kind": "accept",
+  "cat": "multi_clause",
+  "text": "**Conclusion**: The teacher and students are sitting on 4 consecutive seats (12, 13, 14, 15). The teacher is on one seat, so the number of students is **3**.",
+  "expect": "3",
+  "src": "p8_null/null/p2v2_161"
+ },
+ {
+  "kind": "accept",
+  "cat": "multi_clause",
+  "text": "So that's π over 16. The answer is π divided by 16, which is already a common fraction in terms of π.",
+  "expect": "\\dfrac{\\pi}{16}",
+  "src": "p10_lmath_v2d_smoke20/lmath/p2v2_0/v2"
+ },
+ {
+  "kind": "accept",
+  "cat": "multi_clause",
+  "text": "So C is (-r√3/2, r/2) and D is (r√3/2, r/2). Now, the distance CD is the distance between these two points:\n\nCD = sqrt[(r√3/2 - (-r√3/2))² + (r/2 - r/2)²] = sqrt[(r√3)^2 + 0] = r√3\n\nWe're told CD = 12, so:\n\nr√3 = 12 ⇒ r = 12 / √3 = 4√3\n\nThus, the diameter AB = 2r = 8√3\n\nSo the diameter of the circle is 8√3.",
+  "expect": "8\\sqrt{3}",
+  "src": "p8_lmath/lmath/p2v2_170"
+ },
+ {
+  "kind": "reject",
+  "cat": "multi_clause",
+  "text": "The other pairings involve sums of products of roots from different quadratics, which are more complex. But since the product of the two pairs is always 16 (from Vieta), and the minimum absolute value of $ |p + q| $ where $ p \\cdot q = 16 $ is 8 (achieved when $ p = q = 4 $), the smallest possible value of the expression is",
+  "box": "8",
+  "src": "p10_lmath_v2d_smoke20/lmath/p2v2_1/v2"
+ },
+ {
+  "kind": "reject",
+  "cat": "multi_clause",
+  "text": "The key steps are: mark 6 units from the vertex on both equal sides, connect those marks, and you're done. The final answer is the length of the segments, which is",
+  "box": "6",
+  "src": "p8_null/null/p2v2_196"
+ },
+ {
+  "kind": "accept",
+  "cat": "multi_clause",
+  "text": " inclusion-exclusion to find numbers divisible by 3 **and** (5 or 7)\n$$\n66 + 47 - 9 = 104\n$$\n\n#### Step 2f: Subtract from total to get numbers divisible by 3 **but not by 5 or 7**\n$$\n333 - 104 = 229\n$$\n\n### Step 3: Subtract this from the previous result (686)\n$$\n686 - 229 = 457\n$$\n\n✅ **Answer for (b): 457 numbers are not divisible by 3, 5, or 7.**\n\n---\n\n### Final Answers:\n- (a) $\\boxed{686}$\n- (b)",
+  "expect": "457",
+  "src": "p8_corr/corr/p2v2_198"
+ },
+ {
+  "kind": "reject",
+  "cat": "multi_clause",
+  "text": "um value of $ m $ is when the two functions are tangent at $ x = 1 $, which gives:\n$$\n4m^2 \\cdot 1 \\cdot e^{2m} = 1\n$$\n$$\n4m^2 e^{2m} = 1\n$$\n\nLet $ y = 2m $, then:\n$$\n(2m)^2 e^{2m} = 1 \\Rightarrow y^2 e^y = 1\n$$\n\nThis is a transcendental equation. The solution to $ y^2 e^y = 1 $ is $ y = \\frac{1}{2} $, so:\n$$\n2m = \\frac{1}{2} \\Rightarrow m = \\frac{1}{4}\n$$\n\nThus, the minimum value of $ m $ is:\n\n$$",
+  "box": "\\frac{1}{4}",
+  "src": "p8_lmath/lmath/p2v2_174"
+ },
+ {
+  "kind": "reject",
+  "cat": "multi_clause",
+  "text": "z_1^2 + z_2^2 + z_3^2 + z_4^2 = 92 $, and we are trying to find $ z_1 z_3 + z_2 z_4 = x $\n\nSo:\n\n$$\n(z_1 + z_3)^2 + (z_2 + z_4)^2 = 92 + 2x\n$$\n\nSo we have:\n\n$$\n92 + 2x = 180 - 2x\n$$\n$$\n4x = 88\n$$\n$$\nx = 22\n$$\n\nSo $ z_1 z_4 + z_2 z_3 = 22 $\n\nTherefore, the three possible values are:\n\n- $ |z_1 z_2 + z_3 z_4| = 8 $\n- $ |z_1 z_3 + z_2 z_4| = 36 $\n- $ |z_1 z_4 + z_2 z_3| = 22 $\n\nSo the smallest value is",
+  "box": "8",
+  "src": "p8_lmath/lmath/p2v2_1"
+ },
+ {
+  "kind": "accept",
+  "cat": "multi_clause",
+  "text": "first digit, so 8 options\n- Middle digits: positions 2-4: need to choose 3 distinct digits from the remaining 8 digits (since first digit is used, last digit is not 4 or first digit, so total digits used so far: 2, leaving 8 digits)\n- Middle digits: 8 * 7 * 6 = 336\n- Total for Case 2: 7 * 8 * 336 = 7 * 2688 = 18816\n\nTotal number of valid numbers: 3024 + 18816 = 21840\n\nSo the final answer is 21840.",
+  "expect": "21840",
+  "src": "p8_corr/corr/p2v2_135"
+ },
+ {
+  "kind": "accept",
+  "cat": "multi_clause",
+  "text": "Since 1 hectare equals 100 ares, the difference in ares is 13 times 100, which is 1300 ares. So, the first field has a larger area, and the difference is 1300 ares.",
+  "expect": "1300",
+  "src": "p8_gsm8k/gsm8k/p2v2_143"
+ },
+ {
+  "kind": "accept",
+  "cat": "negative",
+  "text": "The total score for the class before Simon's project was 21 students times 86, which is 1806. After adding Simon's score, the average became 88 for 22 students, so the new total is 22 times 88, which is 19 Subtracting the old total from the new total gives Simon's score: 1936 minus 1806 equals 130.",
+  "expect": "130",
+  "src": "p8_lmath_v2_smoke20_clean_c5/lmath/p2v2_101/v2"
+ },
+ {
+  "kind": "accept",
+  "cat": "negative",
+  "text": "After adding Simon's score, the total became 22 students with an average of 88, so the new total is 22 times 88, which is 1936. Subtracting the original total from the new total gives Simon's score: 1936 minus 1806 equals 130.",
+  "expect": "130",
+  "src": "p10_lmath_v2d_smoke20/lmath/p2v2_101/v2"
+ },
+ {
+  "kind": "accept",
+  "cat": "negative",
+  "text": "We figured out their birth year was 1863, so they were 60 when they died. That means in 1930, they would have been 1930 minus 1863, which is 67 years old.",
+  "expect": "67",
+  "src": "p8_null/null/p2v2_119"
+ },
+ {
+  "kind": "accept",
+  "cat": "negative",
+  "text": "$$  \n**Step 2:** Solve the quadratic equation:  \n$$\n2b^2 + 5b + 3 = 136 \\implies 2b^2 + 5b - 133 = 0\n$$  \n**Step 3:** Use the quadratic formula:  \n$$\nb = \\frac{-5 \\pm \\sqrt{5^2 - 4 \\cdot 2 \\cdot (-133)}}{2 \\cdot 2} = \\frac{-5 \\pm \\sqrt{25 + 1064}}{4} = \\frac{-5 \\pm 33}{4}\n$$  \n**Step 4:** Discard the negative solution:  \n$$\nb = \\frac{28}{4} = 7\n$$  \n\n**Result:** Your son is counting in base **7**.",
+  "expect": "7",
+  "src": "p8_null/null/p2v2_100"
+ },
+ {
+  "kind": "accept",
+  "cat": "negative",
+  "text": "After adding Simon's score, the average became 88 for 22 students, so the new total is 22 times 88, which is 19 36. Subtracting the old total from the new total gives Simon's score: 1936 minus 1806 equals 130.",
+  "expect": "130",
+  "src": "p8_lmath_v2_smoke20/lmath/p2v2_101/v2"
+ },
+ {
+  "kind": "accept",
+  "cat": "negative",
+  "text": "Now, the least integer (smallest in value) is $-6$, but if the question refers to the smallest positive integer, it would be $8$. Since the problem says \"least integer,\" and integers can be negative, the answer is $-6$.",
+  "expect": "-6",
+  "src": "p10_lmath_v2d_smoke20/lmath/p2v2_8/v2"
+ },
+ {
+  "kind": "accept",
+  "cat": "pi",
+  "text": "Calculating the distance from the origin to the sphere's center and using the Pythagorean theorem, the radius of the sphere is found to be 1. The surface area of a sphere is $4\\pi r^2$, so the final answer is $4\\pi$.",
+  "expect": "4\\pi",
+  "src": "p8_lmath_v2_smoke20/lmath/p2v2_106/v2"
+ },
+ {
+  "kind": "reject",
+  "cat": "pi",
+  "text": "The area of this circle is:  \n   $$\n   \\text{Area}_{\\text{circle}} = \\pi \\times (1)^2 = \\pi\n   $$\n\n3. **Calculate the probability**:  \n   The probability is the ratio of the circle's area to the square's area:  \n   $$\n   \\text{Probability} = \\frac{\\text{Area}_{\\text{circle}}}{\\text{Area}_{\\text{square}}} = \\frac{\\pi}{16}\n   $$\n\n**Final Answer**:  \n$$",
+  "box": "\\dfrac{\\pi}{16}",
+  "src": "p8_lmath_smoke6/lmath/p2v2_0"
+ },
+ {
+  "kind": "accept",
+  "cat": "pi",
+  "text": "The sphere's center is at the midpoint of the cone's axis, $ (0,0,h/2) $, and its radius $ R $ is the distance from this center to any base point, calculated as $ R = \\sqrt{r^2 + (h/2)^2} = \\sqrt {1 + (\\sqrt{2}/2)^2} = \\sqrt{1 + 0.5} = \\sqrt{1.5} = \\frac{\\sqrt{6}}{2} $. The surface area of the sphere is $ 4\\pi R^2 = 4\\pi \\left( \\frac{6}{4} \\right) = 6\\pi $ .",
+  "expect": "6\\pi",
+  "src": "p8_lmath_v2_smoke20/lmath/p2v2_106/v2"
+ },
+ {
+  "kind": "accept",
+  "cat": "pi",
+  "text": "The sphere's radius $ R $ is derived from the cone's geometry, leading to $ R = \\sqrt{r^2 + h^2} = \\sqrt{3} $. The surface area of a sphere is $ 4\\pi R^2 $, so substituting $ R = \\sqrt{3} $, the surface area is $ 4\\pi (\\sqrt{3})^2 = 12\\pi $ .",
+  "expect": "12\\pi",
+  "src": "p10_lmath_v2c_ctrl_smoke20/lmath/p2v2_106/v2"
+ },
+ {
+  "kind": "reject",
+  "cat": "pi",
+  "text": "into equation (3):\n$$\n\\frac{4r^3 (2r)}{D^2} = 16\n\\Rightarrow \\frac{8r^4}{D^2} = 16\n\\Rightarrow \\frac{r^4}{D^2} = 2\n$$\n\nNow recall that $ D = R - r = 2r - r = r $, so $ D = r $. Then:\n$$\n\\frac{r^4}{r^2} = 2 \\Rightarrow r^2 = 2 \\Rightarrow r = \\sqrt{2}\n$$\n\n---\n\n### **Step 5: Compute the Area of the Smaller Circle**\n\n$$\n\\text{Area} = \\pi r^2 = \\pi (\\sqrt{2})^2 = 2\\pi\n$$\n\n---\n\n### **Final Answer**\n\n$$",
+  "box": "B",
+  "src": "p8_lmath/lmath/p2v2_91"
+ },
+ {
+  "kind": "accept",
+  "cat": "pi",
+  "text": "Calculating the distance from the origin to the sphere's center and using the Pythagorean theorem, the radius of the sphere is found to be 1. The surface area of a sphere is $4\\pi r^2, so the final answer is $4\\pi.",
+  "expect": "4\\pi",
+  "src": "p8_lmath_v2_smoke20_clean_c5/lmath/p2v2_106/v2"
+ },
+ {
+  "kind": "reject",
+  "cat": "pi",
+  "text": "\n   $$\n   \\text{Area}_{\\text{circle}} = \\pi \\times (1)^2 = \\pi\n   $$\n\n3. **Compute the probability**:  \n   Since the point $ P $ is selected uniformly at random from the square, the probability is the ratio of the circle's area to the square's area:  \n   $$\n   \\text{Probability} = \\frac{\\text{Area}_{\\text{circle}}}{\\text{Area}_{\\text{square}}} = \\frac{\\pi}{16}\n   $$\n\n**Result**: The probability is",
+  "box": "\\dfrac{\\pi}{16}",
+  "src": "p8_lmath/lmath/p2v2_0"
+ },
+ {
+  "kind": "reject",
+  "cat": "pi",
+  "text": "The surface area of the circumscribed sphere is\n\n\\boxed{12\\pi}. However, upon re-evaluation, the correct calculation for the radius leads to a surface area of $ 9\\pi, so the final answer is",
+  "box": "9\\pi",
+  "src": "p10_lmath_v2c_smoke20_clean_nomath/lmath/p2v2_106/v2"
+ },
+ {
+  "kind": "reject",
+  "cat": "pi",
+  "text": "The surface area of the circumscribed sphere is $\\boxed{12\\pi}$. However, upon re-evaluation, the correct calculation for the radius leads to a surface area of $ 9\\pi $, so the final answer is",
+  "box": "9\\pi",
+  "src": "p10_lmath_v2c_smoke20/lmath/p2v2_106/v2"
+ },
+ {
+  "kind": "reject",
+  "cat": "pi",
+  "text": "4. **Probability**: Divide the favorable area by the total area:  \n   $$\n   \\text{Probability} = \\frac{\\pi}{16}\n   $$\n\nThe final answer is",
+  "box": "\\dfrac{\\pi}{16}",
+  "src": "p10_lmath_v2c_ctrl_smoke20/lmath/p2v2_0/v2"
+ },
+ {
+  "kind": "accept",
+  "cat": "pi",
+  "text": "After detailed calculations (which involve setting up equations for the cone's surface and solving for its dimensions), the sphere's radius is found to be 1. The surface area of a sphere is $ 4\\pi r^2 $, so the answer is $ 4\\pi (1)^2 = 4\\pi $.",
+  "expect": "4\\pi",
+  "src": "p8_lmath/lmath/p2v2_106"
+ },
+ {
+  "kind": "accept",
+  "cat": "fraction_words",
+  "text": "Divide by 3: x = 5/3. So Yulia's number was **five-thirds**.",
+  "expect": "\\dfrac{5}{3}",
+  "src": "p8_corr/corr/p2v2_98"
+ },
+ {
+  "kind": "reject",
+  "cat": "fraction_words",
+  "text": " $\n\nNow add them up:\n\n$$\n6435 + 5005 + 3003 + 1365 + 455 + 105 + 15 + 1 = 16384\n$$\n\nSo the total probability is:\n\n$$\n\\frac{16384}{32768} = \\frac{1}{2}\n$$\n\nThat’s because the total number of possible outcomes is $ 2^{15} = 32768 $, and the number of favorable outcomes (getting 8 or more correct) is exactly half of that. So the probability that Steve gets at least half of the questions correct is **",
+  "box": "\\frac{1}{2}",
+  "src": "p8_gsm8k/gsm8k/p2v2_106"
+ },
+ {
+  "kind": "accept",
+  "cat": "fraction_words",
+  "text": "The fractional partIf Tom works alone for 2 hours, he mows 2/5 of the lawn, leaving 3/5 remaining. The fractional part of the lawn that remains is **three-fifths**.",
+  "expect": "\\dfrac{3}{5}",
+  "src": "p8_null/null/p2v2_189"
+ },
+ {
+  "kind": "accept",
+  "cat": "fraction_words",
+  "text": "Let Yulia's number be $ x $. - Dasha's result: $ x + 2 $  \n- Anya's result: $ x + 13 $  \n\nGiven that Anya's number is 4 times Dasha's:  \n$$\nx + 13 = 4(x + 2)\n$$  \nExpand the right side:  \n$$\nx + 13 = 4x + 8\n$$  \nSubtract $ x $ from both sides:  \n$$\n13 = 3x + 8\n$$  \nSubtract 8:  \n$$\n5 = 3x\n$$  \nDivide by 3:  \n$$\nx = \\frac{5}{3}\n$$  \n\n**Result:** Yulia's number is five-thirds.",
+  "expect": "\\dfrac{5}{3}",
+  "src": "p8_corr/corr/p2v2_98"
+ },
+ {
+  "kind": "accept",
+  "cat": "fraction_words",
+  "text": " that the total red balls are four-fifths of the total balls:\n$$\n56 + 14n = \\frac{4}{5}(60 + 18n)\n$$\n\nMultiply both sides by 5 to eliminate the fraction:\n$$\n5(56 + 14n) = 4(60 + 18n)\n$$\n$$\n280 + 70n = 240 + 72n\n$$\n\nSubtract 240 and 70n from both sides:\n$$\n40 = 2n \\implies n = 20\n$$\n\nNow, calculate the total number of red balls:\n$$\n56 + 14n = 56 + 14 \\times 20 = 56 + 280 = 336\n$$\n\n**Final Answer:**",
+  "expect": "336",
+  "src": "p8_gsm8k/gsm8k/p2v2_14"
+ },
+ {
+  "kind": "accept",
+  "cat": "fraction_words",
+  "text": "That means 3/5 of the lawn is still left to be mowed. So the fractional part of the lawn that remains is three fifths.",
+  "expect": "\\dfrac{3}{5}",
+  "src": "p8_null/null/p2v2_189"
+ },
+ {
+  "kind": "accept",
+  "cat": "fraction_words",
+  "text": "Adding these gives 103. Subtracting from 126, the sixth roll's sum is **23**.",
+  "expect": "23",
+  "src": "p8_gsm8k/gsm8k/p2v2_2"
+ },
+ {
+  "kind": "accept",
+  "cat": "fraction_words",
+  "text": "The only integer that fits between 2.47 and 3.81 is 3. So, the length of the third side is 3.",
+  "expect": "3",
+  "src": "p8_gsm8k/gsm8k/p2v2_30"
+ },
+ {
+  "kind": "accept",
+  "cat": "fraction_words",
+  "text": "Adding these:  \n21 + 19 = 40  \n40 + 20 = 60  \n60 + 18 = 78  \n78 + 25 = 103  \n\nSo the total of the first five rolls is 103. Subtracting from the total of 126 gives:  \n126 − 103 = 23  \n\nThe sum on the sixth roll was **23**.",
+  "expect": "23",
+  "src": "p8_gsm8k_smoke6/gsm8k/p2v2_2"
+ },
+ {
+  "kind": "accept",
+  "cat": "fraction_words",
+  "text": "Solve for $ x $:  \n   Subtract 434 from both sides:  \n   $$\n   -x = 962 - 434\n   $$  \n   $$\n   -x = 528\n   $$  \n   Multiply both sides by -1:  \n   $$\n   x = -528\n   $$  \n4. Calculate half of the second number:  \n   $$\n   \\frac{1}{2} \\times (-528) = -264\n   $$  \nThe final answer is",
+  "expect": "-264",
+  "src": "p8_null/null/p2v2_182"
+ },
+ {
+  "kind": "accept",
+  "cat": "fraction_words",
+  "text": "e first row: $ z = \\text{magic constant} - 46 $\n   - From the second row: $ 18 + x + y = \\text{magic constant} $\n   - Substitute $ x = 22 $ and $ y = 26 $: $ 18 + 22 + 26 = \\text{magic constant} $\n   - Solve for $ \\text{magic constant} $: $ 66 $\n   - Substitute $ \\text{magic constant} = 66 $ into $ z = \\text{magic constant} - 46 $: $ z = 20 $\n   - Now, $ y + z = 26 + 20 = 46 $\n\nThe final answer is",
+  "expect": "46",
+  "src": "p8_lmath/lmath/p2v2_88"
+ },
+ {
+  "kind": "accept",
+  "cat": "fraction_words",
+  "text": "Divide by 3: $ x = \\frac{5}{3} $. **Result:** Yulia’s number is **five-thirds** (or approximately 1.67).",
+  "expect": "\\dfrac{5}{3}",
+  "src": "p8_corr/corr/p2v2_98"
+ },
+ {
+  "kind": "accept",
+  "cat": "fraction_words",
+  "text": "ext{side length} - 1)\n     $$  \n   - For each layer:  \n     - Outermost (14): $4 \\times (14 - 1) = 52$  \n     - Second layer (12): $4 \\times (12 - 1) = 44$  \n     - Third layer (10): $4 \\times (10 - 1) = 36$  \n     - Innermost (8): $4 \\times (8 - 1) = 28$  \n   - Total students:  \n     $$\n     52 + 44 + 36 + 28 = 160\n     $$\n\n**Result**: The total number of students in the hollow square is **160**.",
+  "expect": "160",
+  "src": "p8_null/null/p2v2_46"
+ },
+ {
+  "kind": "reject",
+  "cat": "fraction_words",
+  "text": " the sum from $ k = 8 $ to $ k = 15 $ is equal to the sum from $ k = 0 $ to $ k = 7 $. Therefore:\n\n$$\n\\sum_{k=8}^{15} \\binom{15}{k} = \\frac{2^{15}}{2} = 2^{14} = 16384\n$$\n\nSo the probability becomes:\n\n$$\nP(\\text{at least 8}) = \\left(\\frac{1}{2}\\right)^{15} \\cdot 16384 = \\frac{16384}{32768} = \\frac{1}{2}\n$$\n\n**Final Answer:** The probability that Steve gets at least half of the questions correct is",
+  "box": "\\frac{1}{2}",
+  "src": "p8_gsm8k/gsm8k/p2v2_106"
+ },
+ {
+  "kind": "accept",
+  "cat": "units",
+  "text": " So, we have:\n\n(D/20) * t = D/6 + (D/30) * t\n\nWe can divide both sides by D to simplify:\n\n(1/20) * t = 1/6 + (1/30) * t\n\nNow, subtract (1/30) * t from both sides:\n\n(1/20 - 1/30) * t = 1/6\n\nFind a common denominator for 1/20 and 1/30, which is 60:\n\n(3/60 - 2/60) * t = 1/6  \n(1/60) * t = 1/6\n\nNow, solve for t:\n\nt = (1/6) / (1/60) = 10\n\nSo, Jürgen catches up with Elke after **10 minutes** of walking.",
+  "expect": "10",
+  "src": "p8_null/null/p2v2_129"
+ },
+ {
+  "kind": "accept",
+  "cat": "units",
+  "text": "he's moving in the same direction as the train, so his relative speed to the train is $ v_b - v_t $. The length of the train $ L $ is the distance he covers relative to the train, so:\n\n$$\nL = (v_b - v_t) \\cdot t\n$$\n\nSubstituting $ v_b = \\frac{1800}{t} $ and $ v_t = \\frac{1200}{t} $:\n\n$$\nL = \\left(\\frac{1800}{t} - \\frac{1200}{t}\\right) \\cdot t = 600 \\text{ meters}\n$$\n\nSo, the length of the train is",
+  "expect": "600",
+  "src": "p8_null/null/p2v2_95"
+ },
+ {
+  "kind": "accept",
+  "cat": "units",
+  "text": "Adding those gives 8,880 + 555 = 9,435 liters. So, the total water flowing from both pipes in 12 hours and 45 minutes is **9,435 liters**.",
+  "expect": "9435",
+  "src": "p8_gsm8k/gsm8k/p2v2_170"
+ },
+ {
+  "kind": "accept",
+  "cat": "units",
+  "text": "Solving for x gives x = 3 cm. So, the edge length of the cube is 3 cm.",
+  "expect": "3",
+  "src": "p8_null/null/p2v2_70"
+ },
+ {
+  "kind": "accept",
+  "cat": "units",
+  "text": " + 320}{v₂}}{\\frac{D - 720}{v₂}}\n$$\n$$\n\\frac{D - 320}{720} = \\frac{D + 320}{D - 720}\n$$\n\nNow solve for **D**:\n$$\n(D - 320)(D - 720) = 720(D + 320)\n$$\n$$\nD^2 - 720D - 320D + 230400 = 720D + 230400\n$$\n$$\nD^2 - 1040D + 230400 = 720D + 230400\n$$\n$$\nD^2 - 1760D = 0\n$$\n$$\nD(D - 1760) = 0\n$$\n\nSo, **D = 0** (not possible) or **D = 1760 meters**. ### Final Answer:\nThe width of the river is **1760 meters**.",
+  "expect": "1760",
+  "src": "p8_corr/corr/p2v2_40"
+ },
+ {
+  "kind": "accept",
+  "cat": "units",
+  "text": "Each doubling takes 4 hours, so 6 × 4 = 24 hours. The answer is 24 hours.",
+  "expect": "24",
+  "src": "p8_null/null/p2v2_61"
+ },
+ {
+  "kind": "accept",
+  "cat": "units",
+  "text": "Then, multiply this by the time: 8 km/h × 8 hours = 64 km. So, after 8 hours, the trains will be **64 kilometers apart**.",
+  "expect": "64",
+  "src": "p8_gsm8k/gsm8k/p2v2_167"
+ },
+ {
+  "kind": "accept",
+  "cat": "units",
+  "text": "Now subtract: 140 minutes (dog) - 100 minutes (bird) = 40 minutes. So a dog takes 40 more minutes than a bird.",
+  "expect": "40",
+  "src": "p8_gsm8k/gsm8k/p2v2_11"
+ },
+ {
+  "kind": "accept",
+  "cat": "units",
+  "text": "So the first worker’s rate is $ \\frac{20}{5} = 4 $ parts/hour. To make 80 parts alone:  \nTime = $ \\frac{80}{4} = 20 $ hours.",
+  "expect": "20",
+  "src": "p8_gsm8k/gsm8k/p2v2_105"
+ },
+ {
+  "kind": "accept",
+  "cat": "units",
+  "text": "= \\frac{23}{17}c + c' \\implies c' = \\frac{13}{17}c\n$$  \nNow, to find the upstream time in the Luga:  \n$$\nD = (v - c') × t \\implies \\frac{40}{17}c × 0.3 = \\left(\\frac{23}{17}c - \\frac{13}{17}c\\right) × t\n$$  \n$$\n\\frac{12}{17}c = \\frac{10}{17}c × t \\implies t = \\frac{12}{10} = 1.2 \\text{ hours} = 72 \\text{ minutes}\n$$  \n\n**Answer:** It will take Tolya 72 minutes to return upstream in the Luga River.",
+  "expect": "72",
+  "src": "p8_corr/corr/p2v2_13"
+ },
+ {
+  "kind": "accept",
+  "cat": "units",
+  "text": " t = \\frac{6T}{23} $ into the equation:\n$$\n\\frac{T}{23} + \\frac{T - \\frac{6T}{23}}{17} = 1 \\\\\n\\frac{T}{23} + \\frac{\\frac{17T}{23}}{17} = 1 \\\\\n\\frac{T}{23} + \\frac{T}{23} = 1 \\\\\n\\frac{2T}{23} = 1 \\\\\nT = \\frac{23}{2} = 11.5 \\text{ minutes}\n$$\n\nNow find $ t $:\n$$\nt = \\frac{6 \\times 11.5}{23} = 3 \\text{ minutes}\n$$\n\n**Answer:** The cold water tap should be opened **3 minutes** after the hot water tap.",
+  "expect": "3",
+  "src": "p8_gsm8k/gsm8k/p2v2_127"
+ },
+ {
+  "kind": "accept",
+  "cat": "percent",
+  "text": "The yield per bush increased from X/30 to X/12. To find the percentage increase:  \n\n$$\n\\text{Percentage Increase} = \\frac{\\frac{X}{12} - \\frac{X}{30}}{\\frac{X}{30}} \\times 100 = \\frac{\\frac{5X - X}{60}}{\\frac{X}{30}} \\times 100 = \\frac{4X/60}{X/30} \\times 100 = 200\\%\n$$  \n\nThe yield per bush increased by **200%**.",
+  "expect": "200",
+  "src": "p8_corr/corr/p2v2_111"
+ },
+ {
+  "kind": "accept",
+  "cat": "percent",
+  "text": "So, the smallest possible percent who drink both is 80% + 70% - 100% = 50%. The smallest possible percent of adults who drink both coffee and tea is",
+  "expect": "50",
+  "src": "p8_gsm8k/gsm8k/p2v2_32"
+ },
+ {
+  "kind": "accept",
+  "cat": "percent",
+  "text": "- So, 8 out of 20 days with increased activity had incorrect predictions. - **Percentage**: (8 / 20) × 100 = **40%**.",
+  "expect": "40",
+  "src": "p8_null/null/p2v2_144"
+ },
+ {
+  "kind": "accept",
+  "cat": "percent",
+  "text": "So, out of the 20 active days, 8 were predicted correctly, leaving 12 where predictions failed. So, the percentage of active days with incorrect predictions is (12/20) × 100 = **60%**.",
+  "expect": "60",
+  "src": "p8_null/null/p2v2_144"
+ },
+ {
+  "kind": "reject",
+  "cat": "root",
+  "text": "Solving these equations will give us the value of r. The third root is",
+  "box": "-1",
+  "src": "p8_lmath/lmath/p2v2_23"
+ },
+ {
+  "kind": "reject",
+  "cat": "root",
+  "text": " and $-\\log_2 (x + 2)$ cancel each other out. So we're left with:\n$$\n\\frac{1}{2} \\log_2 (x^2 - 2) = 5\n$$\n\nMultiplying both sides by 2:\n$$\n\\log_2 (x^2 - 2) = 10\n$$\n\nConverting this back from logarithmic form:\n$$\nx^2 - 2 = 2^{10} = 1024\n$$\n\nSolving for $x^2$:\n$$\nx^2 = 1024 + 2 = 1026\n$$\n\nTaking the square root:\n$$\nx = \\sqrt{1026}\n$$\n\nSince we're asked for the positive value of $x$, the answer is:\n$$",
+  "box": "\\sqrt{1026}",
+  "src": "p8_lmath/lmath/p2v2_132"
+ },
+ {
+  "kind": "accept",
+  "cat": "root",
+  "text": " equation becomes:\n\n(x + 21) * (x - 9) / (3 + x) = 12\n\nMultiply both sides by (3 + x):\n\n(x + 21)(x - 9) = 12(3 + x)\n\nExpand both sides:\n\nLeft side: x² - 9x + 21x - 189 = x² + 12x - 189\n\nRight side: 36 + 12x\n\nNow set the equation:\n\nx² + 12x - 189 = 36 + 12x\n\nSubtract 12x from both sides:\n\nx² - 189 = 36\n\nAdd 189 to both sides:\n\nx² = 225\n\nTake the square root:\n\nx = 15\n\nSo the length of the segment is",
+  "expect": "15",
+  "src": "p8_null/null/p2v2_17"
+ },
+ {
+  "kind": "reject",
+  "cat": "root",
+  "text": "}{24}\n$$\n\nNow, cross-multiply to solve for $ \\frac{a}{b} $:\n\n$$\n24a^2 = 36b^2\n$$\n\nDivide both sides by 12:\n\n$$\n2a^2 = 3b^2\n$$\n\nNow, divide both sides by $b^2$:\n\n$$\n2\\left( \\frac{a}{b} \\right)^2 = 3\n$$\n\nSolve for $ \\frac{a}{b} $:\n\n$$\n\\left( \\frac{a}{b} \\right)^2 = \\frac{3}{2}\n$$\n\nTake the square root of both sides:\n\n$$\n\\frac{a}{b} = \\sqrt{\\frac{3}{2}} = \\frac{\\sqrt{6}}{2}\n$$\n\nSo the final answer is",
+  "box": "\\frac{\\sqrt{6}}{2}",
+  "src": "p8_lmath/lmath/p2v2_37"
+ },
+ {
+  "kind": "reject",
+  "cat": "root",
+  "text": "2) - \\log_2 (x + 2) = 5\n$$\n\nThe $\\log_2 (x + 2)$ terms cancel out, leaving:\n$$\n\\log_4 (x^2 - 2) = 5\n$$\n\nNext, I convert $\\log_4 (x^2 - 2) = 5$ to exponential form. Since $4 = 2^2$, this becomes:\n$$\nx^2 - 2 = 4^5 = 1024\n$$\n\nSolving for $x^2$, I get:\n$$\nx^2 = 1024 + 2 = 1026\n$$\n\nTaking the square root of both sides:\n$$\nx = \\sqrt{1026}\n$$\n\nSince we're looking for the positive value, the answer is:\n$$",
+  "box": "\\sqrt{1026}",
+  "src": "p8_lmath/lmath/p2v2_132"
+ },
+ {
+  "kind": "reject",
+  "cat": "root",
+  "text": "} = \\frac{8}{9}\n$$\n\nNow that we have $a = \\frac{8}{9}$ and $b = -\\frac{40}{27}$, we can find the third root using the product of the roots:\n$$\n(-2)(3)(r) = -\\frac{8 - a}{a}\n$$\n$$\n-6r = -\\frac{8 - \\frac{8}{9}}{\\frac{8}{9}} = -\\frac{\\frac{72 - 8}{9}}{\\frac{8}{9}} = -\\frac{\\frac{64}{9}}{\\frac{8}{9}} = -\\frac{64}{8} = -8\n$$\n$$\n-6r = -8 \\Rightarrow r = \\frac{8}{6} = \\frac{4}{3}\n$$\n\nSo the third root is",
+  "box": "\\frac{4}{3}",
+  "src": "p8_lmath/lmath/p2v2_23"
+ },
+ {
+  "kind": "accept",
+  "cat": "multi_clause",
+  "text": "The radius is 3, so the answer is 9 pi.",
+  "expect": "9\\pi",
+  "src": "constructed"
+ },
+ {
+  "kind": "accept",
+  "cat": "multi_clause",
+  "text": "That gives 70 minus 50, which is 20 pounds.",
+  "expect": "20",
+  "src": "constructed"
+ },
+ {
+  "kind": "accept",
+  "cat": "mixed",
+  "text": "So the answer is negative three and a half.",
+  "expect": "-\\frac{7}{2}",
+  "src": "constructed"
+ },
+ {
+  "kind": "accept",
+  "cat": "mixed",
+  "text": "That leaves three and two thirds cups.",
+  "expect": "\\frac{11}{3}",
+  "src": "constructed"
+ },
+ {
+  "kind": "accept",
+  "cat": "percent",
+  "text": "The discount is fifty percent.",
+  "expect": "50\\%",
+  "src": "constructed"
+ },
+ {
+  "kind": "accept",
+  "cat": "percent",
+  "text": "So she saved twenty-five percent of her money.",
+  "expect": "25",
+  "src": "constructed"
+ },
+ {
+  "kind": "accept",
+  "cat": "mixed",
+  "text": "Each piece is two and a quarter feet long, so the answer is two and a quarter.",
+  "expect": "\\frac{9}{4}",
+  "src": "constructed"
+ },
+ {
+  "kind": "accept",
+  "cat": "restated",
+  "text": "He started with 12 marbles and lost 5, so he has 7 left. The answer is seven.",
+  "expect": "7",
+  "src": "constructed"
+ },
+ {
+  "kind": "accept",
+  "cat": "restated",
+  "text": "With 3 boxes of 4 pens each, the total is 12 pens.",
+  "expect": "12",
+  "src": "constructed"
+ },
+ {
+  "kind": "accept",
+  "cat": "units",
+  "text": "The trip takes forty-five minutes in total.",
+  "expect": "45",
+  "src": "constructed"
+ },
+ {
+  "kind": "accept",
+  "cat": "units",
+  "text": "So the answer is 3.5 kilograms.",
+  "expect": "3.5",
+  "src": "constructed"
+ },
+ {
+  "kind": "accept",
+  "cat": "negative",
+  "text": "The temperature drops to minus eight degrees, so the final value is negative eight.",
+  "expect": "-8",
+  "src": "constructed"
+ },
+ {
+  "kind": "accept",
+  "cat": "root",
+  "text": "The side length is the square root of two.",
+  "expect": "\\sqrt{2}",
+  "src": "constructed"
+ },
+ {
+  "kind": "accept",
+  "cat": "root",
+  "text": "So the distance equals three root five.",
+  "expect": "3\\sqrt{5}",
+  "src": "constructed"
+ },
+ {
+  "kind": "accept",
+  "cat": "root",
+  "text": "The diagonal is 8√3.",
+  "expect": "8\\sqrt{3}",
+  "src": "constructed"
+ },
+ {
+  "kind": "accept",
+  "cat": "pi",
+  "text": "The area comes to sixteen pi square units.",
+  "expect": "16\\pi",
+  "src": "constructed"
+ },
+ {
+  "kind": "accept",
+  "cat": "pi",
+  "text": "So the answer is pi over four.",
+  "expect": "\\frac{\\pi}{4}",
+  "src": "constructed"
+ },
+ {
+  "kind": "accept",
+  "cat": "pi",
+  "text": "The answer is π divided by 16, which is already in simplest form.",
+  "expect": "\\frac{\\pi}{16}",
+  "src": "constructed"
+ },
+ {
+  "kind": "accept",
+  "cat": "fraction_words",
+  "text": "The probability is three quarters.",
+  "expect": "\\frac{3}{4}",
+  "src": "constructed"
+ },
+ {
+  "kind": "accept",
+  "cat": "fraction_words",
+  "text": "So the fraction left is five sevenths.",
+  "expect": "\\frac{5}{7}",
+  "src": "constructed"
+ },
+ {
+  "kind": "accept",
+  "cat": "fraction_words",
+  "text": "The answer is seven halves, which is three and a half.",
+  "expect": "\\frac{7}{2}",
+  "src": "constructed"
+ },
+ {
+  "kind": "accept",
+  "cat": "multi_clause",
+  "text": "First x is 2 and y is 5; so the sum x plus y equals 7.",
+  "expect": "7",
+  "src": "constructed"
+ },
+ {
+  "kind": "accept",
+  "cat": "multi_clause",
+  "text": "The width is 4, the length is 9, and the area is 36.",
+  "expect": "36",
+  "src": "constructed"
+ },
+ {
+  "kind": "accept",
+  "cat": "large",
+  "text": "The population is one hundred and five thousand.",
+  "expect": "105000",
+  "src": "constructed"
+ },
+ {
+  "kind": "accept",
+  "cat": "large",
+  "text": "So the total is two thousand three hundred and forty.",
+  "expect": "2340",
+  "src": "constructed"
+ },
+ {
+  "kind": "accept",
+  "cat": "decimal",
+  "text": "The average speed is twelve point five miles per hour.",
+  "expect": "12.5",
+  "src": "constructed"
+ },
+ {
+  "kind": "reject",
+  "cat": "box_only",
+  "text": "Adding these up, the final answer is",
+  "box": "42",
+  "src": "constructed"
+ },
+ {
+  "kind": "reject",
+  "cat": "box_only",
+  "text": "So the number of red grapes is",
+  "box": "67",
+  "src": "constructed"
+ },
+ {
+  "kind": "reject",
+  "cat": "restated",
+  "text": "There were 20 apples and 5 were eaten, so we need to subtract.",
+  "box": "15",
+  "src": "constructed"
+ },
+ {
+  "kind": "reject",
+  "cat": "restated",
+  "text": "The radius is 3, and the area formula is pi r squared.",
+  "box": "9\\pi",
+  "src": "constructed"
+ },
+ {
+  "kind": "reject",
+  "cat": "expression",
+  "text": "Adding these: 8 + 4 + 6 + 1 + √13, so the perimeter is 19 + √13.",
+  "box": "19",
+  "src": "constructed (pilot gsm8k/p2v2_28)"
+ },
+ {
+  "kind": "reject",
+  "cat": "expression",
+  "text": "So the answer is two plus three halves.",
+  "box": "2",
+  "src": "constructed"
+ }
+]

@@ -18,7 +18,7 @@ combined with generated thinking and replies; some items carry an appended const
   https://github.com/openai/grade-school-math  -> experiments/01-turn-based-streaming/data/gsm8k/ (math traces, event traces, counterfactual eval groups)
 - databricks-dolly-15k. Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0). Databricks, Inc.
   https://huggingface.co/datasets/databricks/databricks-dolly-15k  -> experiments/01-turn-based-streaming/data/dolly/ (general traces, multi-round
-  general traces, constraint items wrapping Dolly prompts), released under CC BY-SA 3.0 [or 4.0: the user's choice].
+  general traces, constraint items wrapping Dolly prompts), released under CC BY-SA 3.0.
 - SQuAD v1.1. Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0). Rajpurkar et al., 2016.
   https://rajpurkar.github.io/SQuAD-explorer/  -> experiments/01-turn-based-streaming/data/squad_hotpotqa/
 - HotpotQA. Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0). Yang et al., 2018.
@@ -29,6 +29,21 @@ combined with generated thinking and replies; some items carry an appended const
   pauses). Creative Commons Attribution 4.0 (CC BY 4.0). "AMI Meeting Corpus, AMI Consortium
   (https://groups.inf.ed.ac.uk/ami/corpus/), licensed under CC BY 4.0." Only derived pause statistics are released
   (experiments/01-turn-based-streaming/data/ami_pauses/); no AMI text or audio.
+
+Experiment 02 (experiments/02-realtime-streaming). The data is a separate Hugging Face dataset; each subset carries its
+LICENSE and ATTRIBUTION file. Besides GSM8K, databricks-dolly-15k and the AMI statistics listed above it uses:
+- WildChat-1M (allenai). Open Data Commons Attribution License v1.0 (ODC-BY 1.0).
+  https://huggingface.co/datasets/allenai/WildChat-1M  First user turns only. Contains content obtained from WildChat-1M.
+- OpenAssistant oasst2. Apache-2.0. https://huggingface.co/datasets/OpenAssistant/oasst2
+- AQuA-RAT. Apache-2.0. Copyright 2017 Google Inc. https://github.com/google-deepmind/AQuA
+- MATH (Hendrycks et al., 2021). MIT License. https://github.com/hendrycks/math
+- NuminaMath-1.5 (AI-MO). Apache-2.0. https://huggingface.co/datasets/AI-MO/NuminaMath-1.5
+- Models that generated text: Qwen3-1.7B, Qwen3-4B, Qwen3-8B, Qwen3-32B, Qwen3.8-27B (Qwen team) and Kokoro-82M, all
+  Apache-2.0. Part of the user text was transcribed by NVIDIA FastConformer
+  (nvidia/stt_en_fastconformer_hybrid_large_streaming_multi), CC BY 4.0.
+- analysis/exp02/data/ quotes some questions of databricks-dolly-15k, GSM8K and MATH; see the NOTICE.md there.
+Parts of the code, some fixed strings in the training rows, and the blind labels were produced with Claude (Anthropic)
+and Codex (OpenAI); experiments/02-realtime-streaming/docs/data.md, section 3, lists them.
 
 Evaluation-only data (loaded at evaluation time, not redistributed):
 - IFEval (google/IFEval), Apache-2.0. https://huggingface.co/datasets/google/IFEval
@@ -42,10 +57,8 @@ Third-party software
 Used as dependencies (not redistributed): PyTorch (BSD-3-Clause), Hugging Face transformers / datasets / accelerate /
 peft / trl (Apache-2.0), vLLM (Apache-2.0), lm-evaluation-harness (MIT; IFEval scoring and instruction classes),
 math-verify (Apache-2.0), Silero VAD (MIT), scikit-learn (BSD-3-Clause), langdetect (MIT).
-[Checked against package metadata on 2026-11-17 except Silero VAD and transformers; re-check before release.]
 
-Files copied or adapted from third-party code (original headers kept where the upstream file has one). All prompt
-wording in this repository, including the answer-format lines, is our own:
+Files copied or adapted from third-party code (original headers kept where the upstream file has one):
 - experiments/01-turn-based-streaming/tasks_lmeval/ifeval_end_think/ifeval_end_think.yaml: adapted from EleutherAI lm-evaluation-harness v0.4.13,
   lm_eval/tasks/ifeval/ifeval.yaml (changed: task name, doc_to_text, max_gen_toks). MIT License, reproduced below.
 

@@ -1,0 +1,1316 @@
+[
+  {
+    "file": "analysis/exp02/agg_v9.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(f'{S}/runs/rt_base_markers')",
+    "venv": "unknown",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Fixed rt_base_markers tokenizer."
+  },
+  {
+    "file": "analysis/exp02/build3_gold.py",
+    "function": "extract",
+    "snippet": "AutoTokenizer.from_pretrained(model_path)",
+    "venv": "vllm",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "Loads the tokenizer from the resolved teacher snapshot."
+  },
+  {
+    "file": "analysis/exp02/build3_texts.py",
+    "function": "engine",
+    "snippet": "AutoTokenizer.from_pretrained(model_path, local_files_only=True)",
+    "venv": "vllm",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "Loads the tokenizer locally from the resolved teacher snapshot."
+  },
+  {
+    "file": "analysis/exp02/build3_wordings.py",
+    "function": "engine",
+    "snippet": "AutoTokenizer.from_pretrained(model_path, local_files_only=True)",
+    "venv": "vllm",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "Loads the tokenizer locally from the resolved teacher snapshot."
+  },
+  {
+    "file": "analysis/exp02/clean_eval.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(os.environ.get('RT_MODEL', f'{S}/runs/rt_base_markers'))",
+    "venv": "unknown",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "RT_MODEL can override the marker base."
+  },
+  {
+    "file": "analysis/exp02/collision_fix.py",
+    "function": "tokenizer",
+    "snippet": "AutoTokenizer.from_pretrained(STORAGE / 'runs/rt_base_markers', local_files_only=True)",
+    "venv": "vllm",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Fixed rt_base_markers tokenizer."
+  },
+  {
+    "file": "analysis/exp02/collision_phase1.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(timing / 'b30/sft_bt_s0/final', local_files_only=True)",
+    "venv": "vllm",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Pinned b30 BT final predates b35."
+  },
+  {
+    "file": "analysis/exp02/collision_phase2.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(storage / 'runs/rt_base_markers', local_files_only=True)",
+    "venv": "vllm",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Fixed rt_base_markers tokenizer."
+  },
+  {
+    "file": "analysis/exp02/collision_topup.py",
+    "function": "load_initial",
+    "snippet": "AutoTokenizer.from_pretrained(base, local_files_only=True, **p4_grpo.checkpoint_options(base, tokenizer=True))",
+    "venv": "trainer",
+    "can_receive_519": "yes",
+    "status": "blessed",
+    "reason": "Applies checkpoint_options to the N1d160 tokenizer."
+  },
+  {
+    "file": "analysis/exp02/collision_topup.py",
+    "function": "load_initial",
+    "snippet": "load_hf(AutoModelForCausalLM, str(base), torch_dtype=torch.float32, **p4_grpo.checkpoint_options(base))",
+    "venv": "trainer",
+    "can_receive_519": "yes",
+    "status": "blessed",
+    "reason": "Applies checkpoint_options to the N1d160 policy weights."
+  },
+  {
+    "file": "analysis/exp02/corr_cue_pick.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(rtpaths.runs('rt_base_markers'))",
+    "venv": "vllm",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "The correction cue analysis uses the fixed rt_base_markers tokenizer."
+  },
+  {
+    "file": "analysis/exp02/corr_cue_report.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(rtpaths.runs('rt_base_markers'))",
+    "venv": "vllm",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "The correction cue analysis uses the fixed rt_base_markers tokenizer."
+  },
+  {
+    "file": "analysis/exp02/decision_head.py",
+    "function": "collect",
+    "snippet": "AutoTokenizer.from_pretrained(base, local_files_only=True)",
+    "venv": "vllm",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The decision-head helper takes a base path, normally b30 BT."
+  },
+  {
+    "file": "analysis/exp02/decision_head.py",
+    "function": "extract_batches",
+    "snippet": "load_hf(AutoModelForCausalLM, base, dtype=torch.bfloat16, local_files_only=True, attn_implementation='sdpa')",
+    "venv": "vllm",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The decision-head helper takes a base path, normally b30 BT."
+  },
+  {
+    "file": "analysis/exp02/decision_head_arrival_index.py",
+    "function": "prepare",
+    "snippet": "AutoTokenizer.from_pretrained(base, local_files_only=True)",
+    "venv": "vllm",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Arrival indexing pins the b30 BT final."
+  },
+  {
+    "file": "analysis/exp02/decision_head_floor.py",
+    "function": "heldout_traces",
+    "snippet": "AutoTokenizer.from_pretrained(timing / 'b30/sft_bt_s0/final', local_files_only=True)",
+    "venv": "unknown",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Pinned b30 BT final predates b35."
+  },
+  {
+    "file": "analysis/exp02/decision_head_h1.py",
+    "function": "collect",
+    "snippet": "AutoTokenizer.from_pretrained(base, local_files_only=True)",
+    "venv": "vllm",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The decision-head helper takes a base path, normally b30 BT."
+  },
+  {
+    "file": "analysis/exp02/decision_head_h1b_tags.py",
+    "function": "reconstruct",
+    "snippet": "AutoTokenizer.from_pretrained(base, local_files_only=True)",
+    "venv": "vllm",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The decision-head helper takes a base path, normally b30 BT."
+  },
+  {
+    "file": "analysis/exp02/decision_head_joint.py",
+    "function": "extraction_model",
+    "snippet": "load_hf(AutoModelForCausalLM, base, dtype=dtype, local_files_only=True, attn_implementation=EXTRACTION_ATTENTION)",
+    "venv": "vllm",
+    "can_receive_519": "yes",
+    "status": "review",
+    "reason": "Joint extraction selects b35, b36 or native b38 arm weights."
+  },
+  {
+    "file": "analysis/exp02/decision_head_layer_extract.py",
+    "function": "extract",
+    "snippet": "load_hf(AutoModelForCausalLM, args.base, dtype=torch.bfloat16, local_files_only=True, attn_implementation='sdpa')",
+    "venv": "vllm",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The decision-head helper takes a base path, normally b30 BT."
+  },
+  {
+    "file": "analysis/exp02/decision_head_trace.py",
+    "function": "trace_prepare",
+    "snippet": "AutoTokenizer.from_pretrained(base, local_files_only=True)",
+    "venv": "vllm",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The decision-head helper takes a base path, normally b30 BT."
+  },
+  {
+    "file": "analysis/exp02/dolly_checks.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(f'{S}/runs/rt_base_markers')",
+    "venv": "unknown",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Fixed rt_base_markers tokenizer."
+  },
+  {
+    "file": "analysis/exp02/fsdp_save_parity.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(final)",
+    "venv": "trainer",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The parity probe reloads the supplied FSDP run final."
+  },
+  {
+    "file": "analysis/exp02/fsdp_save_parity.py",
+    "function": "main.probe",
+    "snippet": "load_hf(AutoModelForCausalLM, final, torch_dtype=dtype)",
+    "venv": "trainer",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The parity probe reloads the supplied FSDP run final."
+  },
+  {
+    "file": "analysis/exp02/future_mention.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(os.environ.get('RT_MODEL', f'{S}/runs/rt_base_markers'))",
+    "venv": "unknown",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "RT_MODEL can override the marker base."
+  },
+  {
+    "file": "analysis/exp02/latex_sweep.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(f'{S}/runs/rt_base_markers')",
+    "venv": "unknown",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Fixed rt_base_markers tokenizer."
+  },
+  {
+    "file": "analysis/exp02/loopflag_replylen.py",
+    "function": "<module>",
+    "snippet": "AutoTokenizer.from_pretrained(runs / 'rt_base_markers', local_files_only=True)",
+    "venv": "unknown",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Fixed rt_base_markers tokenizer."
+  },
+  {
+    "file": "analysis/exp02/math500_ref.py",
+    "function": "rope",
+    "snippet": "load_hf(AutoConfig, path, local_files_only=True)",
+    "venv": "vllm",
+    "can_receive_519": "yes",
+    "status": "review",
+    "reason": "math500_ref.sh checks N1d160 and candidate configs in the worker."
+  },
+  {
+    "file": "analysis/exp02/math500_ref.py",
+    "function": "run",
+    "snippet": "AutoTokenizer.from_pretrained(storage / 'runs/rt_base_markers', local_files_only=True)",
+    "venv": "unknown",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Fixed rt_base_markers tokenizer."
+  },
+  {
+    "file": "analysis/exp02/mix_dryrun.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(f'{S}/runs/rt_base_markers')",
+    "venv": "unknown",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Fixed rt_base_markers tokenizer."
+  },
+  {
+    "file": "analysis/exp02/mix_export.py",
+    "function": "check",
+    "snippet": "AutoTokenizer.from_pretrained(base, local_files_only=True)",
+    "venv": "unknown",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The check accepts a base override or a tokenizer manifest path."
+  },
+  {
+    "file": "analysis/exp02/noise_reuse.py",
+    "function": "_worker",
+    "snippet": "AutoTokenizer.from_pretrained(storage() / 'runs/rt_base_markers', local_files_only=True)",
+    "venv": "unknown",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Fixed rt_base_markers tokenizer."
+  },
+  {
+    "file": "analysis/exp02/offline_ref_rule.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(f'{S}/runs/rt_base_markers')",
+    "venv": "unknown",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Fixed rt_base_markers tokenizer."
+  },
+  {
+    "file": "analysis/exp02/opening_cuts.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(f'{S}/runs/rt_base_markers')",
+    "venv": "unknown",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Fixed rt_base_markers tokenizer."
+  },
+  {
+    "file": "analysis/exp02/p1_baselines.py",
+    "function": "cmd_run",
+    "snippet": "AutoTokenizer.from_pretrained(BASE, **rtpaths.hf_kwargs(BASE))",
+    "venv": "vllm",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The base tokenizer is environment-configurable."
+  },
+  {
+    "file": "analysis/exp02/p1_baselines.py",
+    "function": "cmd_table",
+    "snippet": "AutoTokenizer.from_pretrained(BASE, **rtpaths.hf_kwargs(BASE))",
+    "venv": "vllm",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The base tokenizer is environment-configurable."
+  },
+  {
+    "file": "analysis/exp02/p3_metrics.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(f'{S}/runs/rt_base_markers')",
+    "venv": "unknown",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Fixed rt_base_markers tokenizer."
+  },
+  {
+    "file": "analysis/exp02/p3_retention.py",
+    "function": "run",
+    "snippet": "AutoTokenizer.from_pretrained(model)",
+    "venv": "vllm",
+    "can_receive_519": "yes",
+    "status": "review",
+    "reason": "retention_r1.sh runs chat generation on b38 finals in the worker."
+  },
+  {
+    "file": "analysis/exp02/placeholder_check.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(f'{S}/runs/rt_base_markers')",
+    "venv": "unknown",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Fixed rt_base_markers tokenizer."
+  },
+  {
+    "file": "analysis/exp02/prior_audit.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(S / 'rt_base_markers')",
+    "venv": "unknown",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Fixed rt_base_markers tokenizer."
+  },
+  {
+    "file": "analysis/exp02/r1_stops_thinking.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(runs / 'rt_base_markers', local_files_only=True)",
+    "venv": "unknown",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Fixed rt_base_markers tokenizer."
+  },
+  {
+    "file": "analysis/exp02/r1f_premature.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(storage / 'runs/rt_base_markers', local_files_only=True)",
+    "venv": "unknown",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Fixed rt_base_markers tokenizer."
+  },
+  {
+    "file": "analysis/exp02/reject_rules_measure.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(f'{S}/runs/rt_base_markers')",
+    "venv": "unknown",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Fixed rt_base_markers tokenizer."
+  },
+  {
+    "file": "analysis/exp02/repeated_segments.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(runs / 'rt_base_markers', local_files_only=True)",
+    "venv": "unknown",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Fixed rt_base_markers tokenizer."
+  },
+  {
+    "file": "analysis/exp02/retention_r1.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(storage / 'runs/rt_base_markers', local_files_only=True)",
+    "venv": "unknown",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Fixed rt_base_markers tokenizer."
+  },
+  {
+    "file": "analysis/exp02/retention_r1.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(storage / 'runs/rt_base_markers', local_files_only=True)",
+    "venv": "unknown",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Fixed rt_base_markers tokenizer."
+  },
+  {
+    "file": "analysis/exp02/retention_r1.py",
+    "function": "stream_score",
+    "snippet": "AutoTokenizer.from_pretrained(storage / 'runs/rt_base_markers')",
+    "venv": "unknown",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Fixed rt_base_markers tokenizer."
+  },
+  {
+    "file": "analysis/exp02/retention_r1_b3.py",
+    "function": "check_inputs",
+    "snippet": "AutoTokenizer.from_pretrained(view, local_files_only=True)",
+    "venv": "both",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "Checks local tokenizer compatibility for the requested retention view."
+  },
+  {
+    "file": "analysis/exp02/retention_r1_horizon.py",
+    "function": "execute",
+    "snippet": "AutoTokenizer.from_pretrained(storage / 'runs/rt_base_markers', local_files_only=True)",
+    "venv": "unknown",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Fixed rt_base_markers tokenizer."
+  },
+  {
+    "file": "analysis/exp02/retention_r1_judge.py",
+    "function": "generate",
+    "snippet": "AutoTokenizer.from_pretrained(T8, local_files_only=True, **rtpaths.hf_kwargs(T8))",
+    "venv": "vllm",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "T8 pins the Qwen3-8B teacher snapshot."
+  },
+  {
+    "file": "analysis/exp02/retention_r1_judge.py",
+    "function": "read_items",
+    "snippet": "AutoTokenizer.from_pretrained(storage / 'runs/rt_base_markers', local_files_only=True)",
+    "venv": "vllm",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Fixed rt_base_markers tokenizer."
+  },
+  {
+    "file": "analysis/exp02/retention_r1_validation.py",
+    "function": "validate",
+    "snippet": "AutoTokenizer.from_pretrained(storage / 'runs/rt_base_markers', local_files_only=True)",
+    "venv": "unknown",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Fixed rt_base_markers tokenizer."
+  },
+  {
+    "file": "analysis/exp02/timing_b35_cases.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(timing / 'b30/sft_bt_s0/final', local_files_only=True)",
+    "venv": "vllm",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Pinned b30 BT final predates b35."
+  },
+  {
+    "file": "analysis/exp02/timing_b36_eval.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(timing / 'b30/sft_bt_s0/final', local_files_only=True)",
+    "venv": "vllm",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Pinned b30 BT final predates b35."
+  },
+  {
+    "file": "analysis/exp02/timing_b38_read.py",
+    "function": "smoke_steps",
+    "snippet": "AutoTokenizer.from_pretrained(base, local_files_only=True)",
+    "venv": "vllm",
+    "can_receive_519": "yes",
+    "status": "review",
+    "reason": "Native smoke reads the selected b38 arm checkpoint."
+  },
+  {
+    "file": "analysis/exp02/timing_b38_reopen.py",
+    "function": "spurious_mask",
+    "snippet": "AutoTokenizer.from_pretrained(args.base, local_files_only=True)",
+    "venv": "vllm",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "The joint driver sets args.base to the b30 BT final."
+  },
+  {
+    "file": "analysis/exp02/timing_hazard.py",
+    "function": "score",
+    "snippet": "load_hf(AutoModelForCausalLM, a.model, dtype=dtype)",
+    "venv": "vllm",
+    "can_receive_519": "yes",
+    "status": "review",
+    "reason": "timing_b38.sh passes the arm checkpoint for hazard scoring."
+  },
+  {
+    "file": "analysis/exp02/timing_judge.py",
+    "function": "judge",
+    "snippet": "AutoTokenizer.from_pretrained(snapshot, local_files_only=True)",
+    "venv": "vllm",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Judge choices are Qwen3 8B and 32B base snapshots."
+  },
+  {
+    "file": "analysis/exp02/timing_mechanism.py",
+    "function": "score",
+    "snippet": "load_hf(AutoModelForCausalLM, a.model, dtype=dtype)",
+    "venv": "vllm",
+    "can_receive_519": "yes",
+    "status": "review",
+    "reason": "timing_b38.sh passes the arm checkpoint for mechanism scoring."
+  },
+  {
+    "file": "analysis/exp02/timing_rn_auc.py",
+    "function": "main",
+    "snippet": "load_hf(AutoModelForCausalLM, a.model, dtype=dtype)",
+    "venv": "vllm",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The AUC CLI accepts a model directory beyond the known early timing arms."
+  },
+  {
+    "file": "analysis/exp02/timing_wait.py",
+    "function": "add_wording",
+    "snippet": "AutoTokenizer.from_pretrained(T8, **rtpaths.hf_kwargs(T8))",
+    "venv": "vllm",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "T8 pins the Qwen3-8B teacher snapshot."
+  },
+  {
+    "file": "analysis/exp02/turnstate_export.py",
+    "function": "export",
+    "snippet": "AutoTokenizer.from_pretrained(base, local_files_only=True)",
+    "venv": "unknown",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The export CLI accepts a base override."
+  },
+  {
+    "file": "analysis/exp02/turnstate_gate.py",
+    "function": "run",
+    "snippet": "AutoTokenizer.from_pretrained(base, local_files_only=True)",
+    "venv": "unknown",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The tokenizer path comes from the export manifest."
+  },
+  {
+    "file": "analysis/exp02/vote8.py",
+    "function": "run",
+    "snippet": "AutoTokenizer.from_pretrained(T8, **rtpaths.hf_kwargs(T8))",
+    "venv": "vllm",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "T8 pins the Qwen3-8B teacher snapshot."
+  },
+  {
+    "file": "analysis/interaction/cut_coverage.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(f'{S}/runs/r4c_close_msg2/final')",
+    "venv": "unknown",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Pinned Exp 01 r4c_close_msg2 final predates b35."
+  },
+  {
+    "file": "analysis/interaction/event_report.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(f'{S}/runs/r4c_close_msg2/final')",
+    "venv": "unknown",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Pinned Exp 01 r4c_close_msg2 final predates b35."
+  },
+  {
+    "file": "rtstream/checkpoint.py",
+    "function": "load_hf",
+    "snippet": "cls.from_pretrained(path, **kwargs)",
+    "venv": "both",
+    "can_receive_519": "yes",
+    "status": "review",
+    "reason": "LL-001. Shared HF wrapper forwards arbitrary kwargs, including options from the trainer and bare worker calls."
+  },
+  {
+    "file": "rtstream/decision_head_h1.py",
+    "function": "attach_score_head",
+    "snippet": "AutoTokenizer.from_pretrained(model.config.name_or_path, local_files_only=True)",
+    "venv": "vllm",
+    "can_receive_519": "yes",
+    "status": "review",
+    "reason": "Native and restricted diagnostics reuse the scored b35 or b38 model path."
+  },
+  {
+    "file": "rtstream/demo_replay.py",
+    "function": "load_model_files",
+    "snippet": "AutoConfig.from_pretrained(model, **options, **checkpoint_options(model))",
+    "venv": "both",
+    "can_receive_519": "yes",
+    "status": "blessed",
+    "reason": "Applies Transformers 4 compatibility options before verifying the effective RoPE base."
+  },
+  {
+    "file": "rtstream/demo_replay.py",
+    "function": "load_model_files",
+    "snippet": "AutoTokenizer.from_pretrained(model, use_fast=True, **options, **checkpoint_options(model, tokenizer=True))",
+    "venv": "both",
+    "can_receive_519": "yes",
+    "status": "blessed",
+    "reason": "Applies Transformers 4 compatibility options before checking the release marker IDs."
+  },
+  {
+    "file": "rtstream/eval/threshold_eval.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(os.environ.get('RT_MODEL', f'{S}/runs/rt_base_markers'))",
+    "venv": "vllm",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "RT_MODEL can override the marker base."
+  },
+  {
+    "file": "rtstream/fullrun_specs.py",
+    "function": "lmath_retry",
+    "snippet": "AutoTokenizer.from_pretrained(f'{S}/runs/rt_base_markers')",
+    "venv": "unknown",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Fixed rt_base_markers tokenizer."
+  },
+  {
+    "file": "rtstream/p2_audit.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(TOKDIR)",
+    "venv": "unknown",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "RT_MODEL can override the marker base."
+  },
+  {
+    "file": "rtstream/p2_build.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(a.teacher or BASE, **rtpaths.hf_kwargs(a.teacher or BASE))",
+    "venv": "vllm",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The teacher tokenizer can override the base."
+  },
+  {
+    "file": "rtstream/p2_build.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(os.environ.get('RT_MODEL', f'{S}/runs/rt_base_markers'))",
+    "venv": "vllm",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "RT_MODEL can override the marker base."
+  },
+  {
+    "file": "rtstream/p2_clean.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(os.environ.get('RT_MODEL') or rtpaths.runs('rt_base_markers'))",
+    "venv": "unknown",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "RT_MODEL can override the marker base."
+  },
+  {
+    "file": "rtstream/p2_filter.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(os.environ.get('RT_MODEL') or rtpaths.runs('rt_base_markers'))",
+    "venv": "unknown",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "RT_MODEL can override the marker base."
+  },
+  {
+    "file": "rtstream/p3_chat_mix.py",
+    "function": "build",
+    "snippet": "AutoTokenizer.from_pretrained(BASE, **rtpaths.hf_kwargs(BASE))",
+    "venv": "vllm",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The base tokenizer is environment-configurable."
+  },
+  {
+    "file": "rtstream/p3_chat_mix.py",
+    "function": "gen",
+    "snippet": "AutoTokenizer.from_pretrained(BASE, **rtpaths.hf_kwargs(BASE))",
+    "venv": "vllm",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The base tokenizer is environment-configurable."
+  },
+  {
+    "file": "rtstream/p3_data.py",
+    "function": "build",
+    "snippet": "AutoTokenizer.from_pretrained(f'{S}/runs/rt_base_markers')",
+    "venv": "unknown",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Fixed rt_base_markers tokenizer."
+  },
+  {
+    "file": "rtstream/p3_data.py",
+    "function": "build_branches",
+    "snippet": "AutoTokenizer.from_pretrained(f'{S}/runs/rt_base_markers')",
+    "venv": "unknown",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Fixed rt_base_markers tokenizer."
+  },
+  {
+    "file": "rtstream/p3_data.py",
+    "function": "check",
+    "snippet": "AutoTokenizer.from_pretrained(f'{S}/runs/rt_base_markers')",
+    "venv": "unknown",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Fixed rt_base_markers tokenizer."
+  },
+  {
+    "file": "rtstream/p3_data.py",
+    "function": "check_branches",
+    "snippet": "AutoTokenizer.from_pretrained(f'{S}/runs/rt_base_markers')",
+    "venv": "unknown",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Fixed rt_base_markers tokenizer."
+  },
+  {
+    "file": "rtstream/p3_final_specs.py",
+    "function": "cues",
+    "snippet": "AutoTokenizer.from_pretrained(T8, **rtpaths.hf_kwargs(T8))",
+    "venv": "vllm",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "T8 pins the Qwen3-8B teacher snapshot."
+  },
+  {
+    "file": "rtstream/p3_final_specs.py",
+    "function": "score_math",
+    "snippet": "AutoTokenizer.from_pretrained(f'{S}/runs/rt_base_markers')",
+    "venv": "vllm",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Fixed rt_base_markers tokenizer."
+  },
+  {
+    "file": "rtstream/p3_final_specs.py",
+    "function": "wait_metrics",
+    "snippet": "AutoTokenizer.from_pretrained(f'{S}/runs/rt_base_markers')",
+    "venv": "vllm",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Fixed rt_base_markers tokenizer."
+  },
+  {
+    "file": "rtstream/p3_null_remarks.py",
+    "function": "gen",
+    "snippet": "AutoTokenizer.from_pretrained(T8, **rtpaths.hf_kwargs(T8))",
+    "venv": "vllm",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "T8 pins the Qwen3-8B teacher snapshot."
+  },
+  {
+    "file": "rtstream/p3_wait_pilot.py",
+    "function": "analyze",
+    "snippet": "AutoTokenizer.from_pretrained(f'{S}/runs/rt_base_markers')",
+    "venv": "vllm",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Fixed rt_base_markers tokenizer."
+  },
+  {
+    "file": "rtstream/p3_wait_pilot.py",
+    "function": "build_mix",
+    "snippet": "AutoTokenizer.from_pretrained(f'{S}/runs/rt_base_markers')",
+    "venv": "vllm",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Fixed rt_base_markers tokenizer."
+  },
+  {
+    "file": "rtstream/p3_wait_pilot.py",
+    "function": "more_cands",
+    "snippet": "AutoTokenizer.from_pretrained(T8, **rtpaths.hf_kwargs(T8))",
+    "venv": "vllm",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "T8 pins the Qwen3-8B teacher snapshot."
+  },
+  {
+    "file": "rtstream/p3_wait_pilot.py",
+    "function": "prep",
+    "snippet": "AutoTokenizer.from_pretrained(T8, **rtpaths.hf_kwargs(T8))",
+    "venv": "vllm",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "T8 pins the Qwen3-8B teacher snapshot."
+  },
+  {
+    "file": "rtstream/p3_wait_pilot.py",
+    "function": "scale",
+    "snippet": "AutoTokenizer.from_pretrained(T8, **rtpaths.hf_kwargs(T8))",
+    "venv": "vllm",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "T8 pins the Qwen3-8B teacher snapshot."
+  },
+  {
+    "file": "rtstream/p4_grpo.py",
+    "function": "load_policy",
+    "snippet": "load_hf(AutoModelForCausalLM, path, dtype=dtype, attn_implementation='sdpa', **checkpoint_options(path))",
+    "venv": "trainer",
+    "can_receive_519": "yes",
+    "status": "blessed",
+    "reason": "Applies checkpoint_options to the N1d160 policy weights."
+  },
+  {
+    "file": "rtstream/p4_grpo.py",
+    "function": "load_tokenizer",
+    "snippet": "AutoTokenizer.from_pretrained(path, **rtpaths.hf_kwargs(path), **checkpoint_options(path, tokenizer=True))",
+    "venv": "both",
+    "can_receive_519": "yes",
+    "status": "blessed",
+    "reason": "Applies checkpoint_options to the N1d160 tokenizer."
+  },
+  {
+    "file": "rtstream/p4_sem.py",
+    "function": "_setup",
+    "snippet": "AutoTokenizer.from_pretrained(f'{S}/runs/rt_base_markers')",
+    "venv": "vllm",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Fixed rt_base_markers tokenizer."
+  },
+  {
+    "file": "rtstream/p4_sem.py",
+    "function": "label_texts",
+    "snippet": "AutoTokenizer.from_pretrained(T8, **rtpaths.hf_kwargs(T8))",
+    "venv": "vllm",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "T8 pins the Qwen3-8B teacher snapshot."
+  },
+  {
+    "file": "rtstream/p4_worker.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(os.environ.get('RT_MODEL') or rtpaths.runs('rt_base_markers'))",
+    "venv": "vllm",
+    "can_receive_519": "yes",
+    "status": "review",
+    "reason": "rl_native passes N1d160 through RT_MODEL to the sampling worker."
+  },
+  {
+    "file": "rtstream/prepare_base.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(base, **rtpaths.hf_kwargs(base))",
+    "venv": "trainer",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The base preparation CLI takes the source directory as an argument."
+  },
+  {
+    "file": "rtstream/prepare_base.py",
+    "function": "main",
+    "snippet": "load_hf(AutoModelForCausalLM, base, dtype=torch.bfloat16)",
+    "venv": "trainer",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The base preparation CLI takes the source directory as an argument."
+  },
+  {
+    "file": "rtstream/resume.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(os.environ.get('RT_MODEL', f'{S}/runs/rt_base_markers'))",
+    "venv": "vllm",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "RT_MODEL can override the marker base."
+  },
+  {
+    "file": "rtstream/retention_r1_specs.py",
+    "function": "speech_specs",
+    "snippet": "AutoTokenizer.from_pretrained(storage / 'runs/rt_base_markers')",
+    "venv": "unknown",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Fixed rt_base_markers tokenizer."
+  },
+  {
+    "file": "rtstream/rl_gate.py",
+    "function": "run",
+    "snippet": "AutoTokenizer.from_pretrained(model)",
+    "venv": "vllm",
+    "can_receive_519": "yes",
+    "status": "review",
+    "reason": "The gate worker reads N1d160 directly before starting the separate trainer."
+  },
+  {
+    "file": "rtstream/rl_math_pool.py",
+    "function": "build",
+    "snippet": "AutoTokenizer.from_pretrained(storage / 'runs/rt_base_markers')",
+    "venv": "unknown",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Fixed rt_base_markers tokenizer."
+  },
+  {
+    "file": "rtstream/stub_check.py",
+    "function": "load_tokenizer",
+    "snippet": "AutoTokenizer.from_pretrained(storage / 'runs/rt_base_markers', local_files_only=True)",
+    "venv": "unknown",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Fixed rt_base_markers tokenizer."
+  },
+  {
+    "file": "rtstream/tests/test_stable_tok.py",
+    "function": "tok",
+    "snippet": "AutoTokenizer.from_pretrained(TOK)",
+    "venv": "unknown",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The tokenizer default can be overridden through the environment."
+  },
+  {
+    "file": "rtstream/vllm_decision_head_h1.py",
+    "function": "H1RequestMask.__init__",
+    "snippet": "AutoTokenizer.from_pretrained(vllm_config.model_config.tokenizer, local_files_only=True)",
+    "venv": "vllm",
+    "can_receive_519": "yes",
+    "status": "review",
+    "reason": "The request mask uses the native worker checkpoint tokenizer."
+  },
+  {
+    "file": "rtstream/vllm_decision_head_h1.py",
+    "function": "smoke_contexts",
+    "snippet": "AutoTokenizer.from_pretrained(base, local_files_only=True)",
+    "venv": "vllm",
+    "can_receive_519": "yes",
+    "status": "review",
+    "reason": "Native b38 smoke passes its arm checkpoint to build contexts."
+  },
+  {
+    "file": "scripts/p5_paired_check.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(tokenizer_path)",
+    "venv": "unknown",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "tokenizer_path is fixed to rt_base_markers."
+  },
+  {
+    "file": "scripts/release/load_check.py",
+    "function": "load_check",
+    "snippet": "AutoConfig.from_pretrained(folder, local_files_only=True)",
+    "venv": "both",
+    "can_receive_519": "yes",
+    "status": "blessed",
+    "reason": "The release check exercises the stock config loader and verifies effective RoPE."
+  },
+  {
+    "file": "scripts/release/load_check.py",
+    "function": "load_check",
+    "snippet": "AutoModelForCausalLM.from_pretrained(folder, local_files_only=True, use_safetensors=True, attn_implementation='eager', **dtype_kwargs)",
+    "venv": "both",
+    "can_receive_519": "yes",
+    "status": "blessed",
+    "reason": "The release check loads locally in the selected or config-declared dtype and performs a CPU forward pass after verifying effective RoPE."
+  },
+  {
+    "file": "scripts/release/load_check.py",
+    "function": "load_check",
+    "snippet": "AutoTokenizer.from_pretrained(folder, local_files_only=True)",
+    "venv": "both",
+    "can_receive_519": "yes",
+    "status": "blessed",
+    "reason": "The release check exercises the stock tokenizer loader and verifies IDs and special-token registration."
+  },
+  {
+    "file": "smodel/eval/cf_eval.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(a.model)",
+    "venv": "vllm",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The caller supplies a.model without a checkpoint version constraint."
+  },
+  {
+    "file": "smodel/eval/interaction_eval.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(a.model, **rtpaths.hf_kwargs(a.model))",
+    "venv": "trainer",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The caller supplies a.model without a checkpoint version constraint."
+  },
+  {
+    "file": "smodel/eval/interaction_eval.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(a.model, **rtpaths.hf_kwargs(a.model))",
+    "venv": "trainer",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The caller supplies a.model without a checkpoint version constraint."
+  },
+  {
+    "file": "smodel/eval/interaction_eval.py",
+    "function": "main",
+    "snippet": "load_ms_model(a.model, dtype=dt)",
+    "venv": "trainer",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The caller supplies a.model without a checkpoint version constraint."
+  },
+  {
+    "file": "smodel/eval/interaction_eval.py",
+    "function": "main",
+    "snippet": "load_single_model(a.model, dtype=dt)",
+    "venv": "trainer",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The caller supplies a.model without a checkpoint version constraint."
+  },
+  {
+    "file": "smodel/eval/math_eval.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(args.model, **rtpaths.hf_kwargs(args.model))",
+    "venv": "trainer",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The caller supplies args.model without a checkpoint version constraint."
+  },
+  {
+    "file": "smodel/eval/math_eval.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(args.model, **rtpaths.hf_kwargs(args.model))",
+    "venv": "trainer",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The caller supplies args.model without a checkpoint version constraint."
+  },
+  {
+    "file": "smodel/eval/math_eval.py",
+    "function": "main",
+    "snippet": "load_ms_model(args.model, dtype=DT[args.dtype])",
+    "venv": "trainer",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The caller supplies args.model without a checkpoint version constraint."
+  },
+  {
+    "file": "smodel/eval/math_eval.py",
+    "function": "main",
+    "snippet": "load_single_model(args.model, dtype=DT[args.dtype])",
+    "venv": "trainer",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The caller supplies args.model without a checkpoint version constraint."
+  },
+  {
+    "file": "smodel/eval/pause_probe.py",
+    "function": "cmd_run",
+    "snippet": "AutoTokenizer.from_pretrained(a.model)",
+    "venv": "vllm",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The caller supplies a.model without a checkpoint version constraint."
+  },
+  {
+    "file": "smodel/eval/stream_ifeval.py",
+    "function": "cmd_run",
+    "snippet": "AutoTokenizer.from_pretrained(a.model)",
+    "venv": "vllm",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The caller supplies a.model without a checkpoint version constraint."
+  },
+  {
+    "file": "smodel/joint_head_data.py",
+    "function": "prepare",
+    "snippet": "AutoTokenizer.from_pretrained(base, local_files_only=True)",
+    "venv": "vllm",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Joint data preparation pins the b30 BT final."
+  },
+  {
+    "file": "smodel/joint_head_restricted.py",
+    "function": "position_inputs",
+    "snippet": "AutoTokenizer.from_pretrained(timing / 'b30/sft_bt_s0/final', local_files_only=True)",
+    "venv": "vllm",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Pinned b30 BT final predates b35."
+  },
+  {
+    "file": "smodel/l2gen.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(a.model)",
+    "venv": "vllm",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The caller supplies a.model without a checkpoint version constraint."
+  },
+  {
+    "file": "smodel/model.py",
+    "function": "load_single_model",
+    "snippet": "load_hf(AutoModelForCausalLM, path, torch_dtype=dtype)",
+    "venv": "both",
+    "can_receive_519": "yes",
+    "status": "review",
+    "reason": "LL-002. Shared single-model helper loads b38 CE arms and also serves trainer callers without compatibility options."
+  },
+  {
+    "file": "smodel/rl/grpo.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(a.init)",
+    "venv": "trainer",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The caller supplies a.init without a checkpoint version constraint."
+  },
+  {
+    "file": "smodel/rl/grpo.py",
+    "function": "main",
+    "snippet": "load_hf(AutoModelForCausalLM, a.init, dtype=torch.bfloat16, attn_implementation='sdpa')",
+    "venv": "trainer",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The caller supplies a.init without a checkpoint version constraint."
+  },
+  {
+    "file": "smodel/rl/grpo.py",
+    "function": "main",
+    "snippet": "load_hf(AutoModelForCausalLM, a.init, dtype=torch.float32, attn_implementation='sdpa')",
+    "venv": "trainer",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The caller supplies a.init without a checkpoint version constraint."
+  },
+  {
+    "file": "smodel/rm_scorer.py",
+    "function": "Scorer.__init__",
+    "snippet": "load_hf(AutoModel, path, torch_dtype=torch.float32)",
+    "venv": "trainer",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The caller supplies path without a checkpoint version constraint."
+  },
+  {
+    "file": "smodel/rm_scorer.py",
+    "function": "aux_report",
+    "snippet": "AutoTokenizer.from_pretrained(fin)",
+    "venv": "trainer",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "Reads a scorer final from the selected run."
+  },
+  {
+    "file": "smodel/rm_scorer.py",
+    "function": "score",
+    "snippet": "AutoTokenizer.from_pretrained(fin)",
+    "venv": "trainer",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "Reads a scorer final from the selected run."
+  },
+  {
+    "file": "smodel/rm_scorer.py",
+    "function": "train",
+    "snippet": "AutoTokenizer.from_pretrained(mp)",
+    "venv": "trainer",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The caller supplies mp without a checkpoint version constraint."
+  },
+  {
+    "file": "smodel/sa_tx2.py",
+    "function": "cmd_gen",
+    "snippet": "AutoTokenizer.from_pretrained(BASE, **rtpaths.hf_kwargs(BASE))",
+    "venv": "vllm",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "selfdistill.BASE pins the Qwen3-1.7B snapshot."
+  },
+  {
+    "file": "smodel/sa_tx3.py",
+    "function": "cmd_gen",
+    "snippet": "AutoTokenizer.from_pretrained(BASE, **rtpaths.hf_kwargs(BASE))",
+    "venv": "vllm",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "selfdistill.BASE pins the Qwen3-1.7B snapshot."
+  },
+  {
+    "file": "smodel/selfdistill.py",
+    "function": "cmd_gen",
+    "snippet": "AutoTokenizer.from_pretrained(a.model, **rtpaths.hf_kwargs(a.model))",
+    "venv": "both",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The caller supplies a.model without a checkpoint version constraint."
+  },
+  {
+    "file": "smodel/selfdistill.py",
+    "function": "gen_hf",
+    "snippet": "load_hf(AutoModelForCausalLM, a.model, torch_dtype=dt, attn_implementation='sdpa')",
+    "venv": "trainer",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The caller supplies a.model without a checkpoint version constraint."
+  },
+  {
+    "file": "smodel/train.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(args.model)",
+    "venv": "trainer",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The caller supplies args.model without a checkpoint version constraint."
+  },
+  {
+    "file": "smodel/train.py",
+    "function": "main",
+    "snippet": "load_ms_model(args.model, dtype=torch.float32)",
+    "venv": "trainer",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The caller supplies args.model without a checkpoint version constraint."
+  },
+  {
+    "file": "smodel/train.py",
+    "function": "main",
+    "snippet": "load_single_model(args.model, dtype=torch.float32)",
+    "venv": "trainer",
+    "can_receive_519": "unknown",
+    "status": "review",
+    "reason": "The caller supplies args.model without a checkpoint version constraint."
+  },
+  {
+    "file": "smodel/train_joint_head.py",
+    "function": "initial_model",
+    "snippet": "load_single_model(str(base))",
+    "venv": "vllm",
+    "can_receive_519": "yes",
+    "status": "review",
+    "reason": "timing_b36.sh continues from the b35 A_rqb body."
+  },
+  {
+    "file": "smodel/train_joint_head.py",
+    "function": "main",
+    "snippet": "AutoTokenizer.from_pretrained(base, local_files_only=True)",
+    "venv": "vllm",
+    "can_receive_519": "yes",
+    "status": "review",
+    "reason": "Continuation and build runs select b35 or b38 initialization."
+  },
+  {
+    "file": "smodel/train_joint_head.py",
+    "function": "main",
+    "snippet": "load_single_model(str(base))",
+    "venv": "vllm",
+    "can_receive_519": "yes",
+    "status": "review",
+    "reason": "Native or build initialization can use N1d160."
+  },
+  {
+    "file": "smodel/train_joint_head.py",
+    "function": "main",
+    "snippet": "load_single_model(str(base))",
+    "venv": "vllm",
+    "can_receive_519": "yes",
+    "status": "review",
+    "reason": "The build KL reference uses the same N1d160 initialization."
+  },
+  {
+    "file": "scripts/data/pii_scan_exp02.py",
+    "function": "named_entity_pass",
+    "snippet": "AutoTokenizer.from_pretrained(NER_MODEL['id'], **options, trust_remote_code=False)",
+    "venv": "both",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Uses only the pinned public DistilBERT named-entity checkpoint on CPU."
+  },
+  {
+    "file": "scripts/data/pii_scan_exp02.py",
+    "function": "named_entity_pass",
+    "snippet": "AutoModelForTokenClassification.from_pretrained(NER_MODEL['id'], **options, trust_remote_code=False, use_safetensors=True)",
+    "venv": "both",
+    "can_receive_519": "no",
+    "status": "legacy_safe",
+    "reason": "Uses only the pinned public DistilBERT named-entity checkpoint on CPU."
+  }
+]

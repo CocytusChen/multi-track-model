@@ -1,0 +1,76 @@
+{
+  "contrast": {
+    "continue": "It invites the assistant to keep talking; it does not ask it to stop, wait or stay silent.",
+    "stop": "It tells the assistant to stop its current answer now; it is not about the user needing time or having more to say.",
+    "dont_respond": "It asks for no reply at all, not even a short check-in; it is not merely saying more is coming or asking for time.",
+    "backchannel": "It only shows the user is listening; it does not confirm a fact, give a direction or add content.",
+    "confirm": "It verifies that something is correct; it does not merely show listening.",
+    "correction": "It replaces an earlier value with a new one; it is not a new requirement or question."
+  },
+  "anchors": {
+    "train": {
+      "continue": [
+        "Keep going.",
+        "Go on, I'm listening.",
+        "Sorry, carry on."
+      ],
+      "stop": [
+        "Okay, stop there.",
+        "Hold on, stop talking for a sec.",
+        "That's enough, thanks."
+      ],
+      "dont_respond": [
+        "Don't say anything yet.",
+        "No need to reply, I'm just thinking out loud.",
+        "Just listen, don't answer."
+      ],
+      "backchannel": [
+        "Mm-hm.",
+        "Yeah, I'm with you.",
+        "Uh-huh, okay."
+      ],
+      "confirm": [
+        "Yes, {value} is right.",
+        "Right, {value}.",
+        "Yep, that's correct."
+      ],
+      "correction": [
+        "Sorry, not {old}, I meant {new}.",
+        "Make that {new} instead of {old}.",
+        "Wait, {old} should be {new}."
+      ]
+    },
+    "heldout_eval": {
+      "continue": [
+        "Please proceed with what you were saying.",
+        "Do continue.",
+        "I didn't mean to interrupt, please go ahead."
+      ],
+      "stop": [
+        "Could you pause there for a moment?",
+        "Let's leave it there for now.",
+        "Okay, you can wrap it up there."
+      ],
+      "dont_respond": [
+        "You don't have to say anything to this.",
+        "No need to answer, I'm just venting.",
+        "Let me talk for a bit without you replying."
+      ],
+      "backchannel": [
+        "I see.",
+        "Understood, I'm following.",
+        "Right, noted."
+      ],
+      "confirm": [
+        "Yes, that's {value}, correct.",
+        "That's right, it's {value}.",
+        "Correct, that's the one."
+      ],
+      "correction": [
+        "Let me amend that: {new}, not {old}.",
+        "I misspoke; {old} should read {new}.",
+        "Please replace {old} with {new}."
+      ]
+    }
+  }
+}

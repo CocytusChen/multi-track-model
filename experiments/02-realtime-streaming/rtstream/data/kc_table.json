@@ -1,0 +1,572 @@
+{
+ "source": "analysis/exp02/kc_train.py: P2 training input distribution (speech main inputs of the gsm8k / corr / null / dolly specs, 9654 episodes), theta 0.8, 19 Nov",
+ "theta": 0.8,
+ "k_c": {
+  "f/delayed": null,
+  "f/none": null,
+  "f/ontime": null,
+  "m/delayed": 25,
+  "m/none": 13,
+  "m/ontime": 21,
+  "q/delayed": 0,
+  "q/none": null,
+  "q/ontime": 0,
+  "s/delayed": 20,
+  "s/ontime": 23
+ },
+ "counts": {
+  "f/delayed": {
+   "n_end": 0,
+   "n_within": 4571,
+   "k_c": null
+  },
+  "f/none": {
+   "n_end": 0,
+   "n_within": 4496,
+   "k_c": null
+  },
+  "f/ontime": {
+   "n_end": 0,
+   "n_within": 8976,
+   "k_c": null
+  },
+  "m/delayed": {
+   "n_end": 25,
+   "n_within": 104096,
+   "k_c": 25
+  },
+  "m/none": {
+   "n_end": 2464,
+   "n_within": 101563,
+   "k_c": 13
+  },
+  "m/ontime": {
+   "n_end": 71,
+   "n_within": 187544,
+   "k_c": 21
+  },
+  "q/delayed": {
+   "n_end": 1698,
+   "n_within": 415,
+   "k_c": 0
+  },
+  "q/none": {
+   "n_end": 0,
+   "n_within": 8,
+   "k_c": null
+  },
+  "q/ontime": {
+   "n_end": 3493,
+   "n_within": 761,
+   "k_c": 0
+  },
+  "s/delayed": {
+   "n_end": 668,
+   "n_within": 5119,
+   "k_c": 20
+  },
+  "s/ontime": {
+   "n_end": 1235,
+   "n_within": 10584,
+   "k_c": 23
+  }
+ },
+ "k_c_interject": {
+  "f/delayed": null,
+  "f/none": null,
+  "f/ontime": null,
+  "m/delayed": 8,
+  "m/none": 4,
+  "m/ontime": 9,
+  "s/delayed": 0,
+  "s/ontime": 0
+ },
+ "k_c_interject_source": "analysis/exp02/kc_interject.py: 20000 spoken P2 event utterances, theta 0.8, 19 Nov; interruption rate at k_c 0.059",
+ "k_c_interject_counts": {
+  "f/delayed": {
+   "n_end": 0,
+   "n_within": 1613,
+   "k_c": null
+  },
+  "f/none": {
+   "n_end": 0,
+   "n_within": 1480,
+   "k_c": null
+  },
+  "f/ontime": {
+   "n_end": 0,
+   "n_within": 3191,
+   "k_c": null
+  },
+  "m/delayed": {
+   "n_end": 312,
+   "n_within": 35841,
+   "k_c": 8
+  },
+  "m/none": {
+   "n_end": 4925,
+   "n_within": 24941,
+   "k_c": 4
+  },
+  "m/ontime": {
+   "n_end": 592,
+   "n_within": 50973,
+   "k_c": 9
+  },
+  "s/delayed": {
+   "n_end": 4722,
+   "n_within": 0,
+   "k_c": 0
+  },
+  "s/ontime": {
+   "n_end": 9449,
+   "n_within": 0,
+   "k_c": 0
+  }
+ },
+ "k_c_by_form": {
+  "speech": {
+   "f/delayed": null,
+   "f/none": null,
+   "f/ontime": null,
+   "m/delayed": 29,
+   "m/none": 13,
+   "m/ontime": null,
+   "q/delayed": null,
+   "q/none": null,
+   "q/ontime": null,
+   "s/delayed": null,
+   "s/none": null,
+   "s/ontime": null
+  },
+  "typing": {
+   "m/ontime": 28,
+   "q/ontime": 21,
+   "s/ontime": 16
+  }
+ },
+ "k_c_by_form_pooled": {
+  "speech": {
+   "f/delayed": null,
+   "f/none": null,
+   "f/ontime": null,
+   "m/delayed": 22,
+   "m/none": 13,
+   "m/ontime": 21,
+   "q/delayed": 0,
+   "q/none": null,
+   "q/ontime": 0,
+   "s/delayed": 21,
+   "s/none": null,
+   "s/ontime": 23
+  },
+  "typing": {
+   "m/ontime": 25,
+   "q/ontime": 0,
+   "s/ontime": 11
+  }
+ },
+ "k_c_by_form_per_task": {
+  "speech": {
+   "f/delayed": {
+    "gsm8k": null,
+    "corr": null,
+    "null": null,
+    "dolly": null
+   },
+   "f/none": {
+    "gsm8k": null,
+    "corr": null,
+    "null": null,
+    "dolly": null
+   },
+   "f/ontime": {
+    "gsm8k": null,
+    "corr": null,
+    "null": null,
+    "dolly": null
+   },
+   "m/delayed": {
+    "gsm8k": null,
+    "corr": 22,
+    "null": 29,
+    "dolly": 13
+   },
+   "m/none": {
+    "gsm8k": 13,
+    "corr": 14,
+    "null": 14,
+    "dolly": 11
+   },
+   "m/ontime": {
+    "gsm8k": null,
+    "corr": null,
+    "null": null,
+    "dolly": 13
+   },
+   "q/delayed": {
+    "gsm8k": 0,
+    "corr": 0,
+    "null": 0,
+    "dolly": null
+   },
+   "q/none": {
+    "gsm8k": "n/a",
+    "corr": "n/a",
+    "null": "n/a",
+    "dolly": "n/a"
+   },
+   "q/ontime": {
+    "gsm8k": 0,
+    "corr": 0,
+    "null": 0,
+    "dolly": null
+   },
+   "s/delayed": {
+    "gsm8k": null,
+    "corr": null,
+    "null": null,
+    "dolly": 6
+   },
+   "s/none": {
+    "gsm8k": "n/a",
+    "corr": "n/a",
+    "null": "n/a",
+    "dolly": "n/a"
+   },
+   "s/ontime": {
+    "gsm8k": null,
+    "corr": null,
+    "null": null,
+    "dolly": 8
+   }
+  },
+  "typing": {
+   "m/ontime": {
+    "gsm8k": 29,
+    "corr": 29,
+    "null": 26,
+    "dolly": 21
+   },
+   "q/ontime": {
+    "gsm8k": 0,
+    "corr": 0,
+    "null": 0,
+    "dolly": null
+   },
+   "s/ontime": {
+    "gsm8k": 17,
+    "corr": 16,
+    "null": 17,
+    "dolly": 5
+   }
+  }
+ },
+ "k_c_by_form_counts": {
+  "speech": {
+   "f/delayed": {
+    "gsm8k": {
+     "n_end": 0,
+     "n_within": 1447
+    },
+    "corr": {
+     "n_end": 0,
+     "n_within": 1439
+    },
+    "null": {
+     "n_end": 0,
+     "n_within": 1585
+    },
+    "dolly": {
+     "n_end": 0,
+     "n_within": 360
+    }
+   },
+   "f/none": {
+    "gsm8k": {
+     "n_end": 0,
+     "n_within": 1406
+    },
+    "corr": {
+     "n_end": 0,
+     "n_within": 1438
+    },
+    "null": {
+     "n_end": 0,
+     "n_within": 1421
+    },
+    "dolly": {
+     "n_end": 0,
+     "n_within": 310
+    }
+   },
+   "f/ontime": {
+    "gsm8k": {
+     "n_end": 0,
+     "n_within": 2689
+    },
+    "corr": {
+     "n_end": 0,
+     "n_within": 2807
+    },
+    "null": {
+     "n_end": 0,
+     "n_within": 2727
+    },
+    "dolly": {
+     "n_end": 0,
+     "n_within": 613
+    }
+   },
+   "m/delayed": {
+    "gsm8k": {
+     "n_end": 1,
+     "n_within": 35005
+    },
+    "corr": {
+     "n_end": 2,
+     "n_within": 36500
+    },
+    "null": {
+     "n_end": 6,
+     "n_within": 36557
+    },
+    "dolly": {
+     "n_end": 35,
+     "n_within": 24072
+    }
+   },
+   "m/none": {
+    "gsm8k": {
+     "n_end": 783,
+     "n_within": 33862
+    },
+    "corr": {
+     "n_end": 767,
+     "n_within": 34997
+    },
+    "null": {
+     "n_end": 733,
+     "n_within": 34291
+    },
+    "dolly": {
+     "n_end": 737,
+     "n_within": 21063
+    }
+   },
+   "m/ontime": {
+    "gsm8k": {
+     "n_end": 1,
+     "n_within": 61483
+    },
+    "corr": {
+     "n_end": 2,
+     "n_within": 64327
+    },
+    "null": {
+     "n_end": 8,
+     "n_within": 63863
+    },
+    "dolly": {
+     "n_end": 60,
+     "n_within": 39821
+    }
+   },
+   "q/delayed": {
+    "gsm8k": {
+     "n_end": 720,
+     "n_within": 2
+    },
+    "corr": {
+     "n_end": 709,
+     "n_within": 3
+    },
+    "null": {
+     "n_end": 736,
+     "n_within": 4
+    },
+    "dolly": {
+     "n_end": 0,
+     "n_within": 498
+    }
+   },
+   "q/none": {
+    "gsm8k": {
+     "n_end": 0,
+     "n_within": 0
+    },
+    "corr": {
+     "n_end": 0,
+     "n_within": 0
+    },
+    "null": {
+     "n_end": 0,
+     "n_within": 0
+    },
+    "dolly": {
+     "n_end": 0,
+     "n_within": 9
+    }
+   },
+   "q/ontime": {
+    "gsm8k": {
+     "n_end": 1431,
+     "n_within": 1
+    },
+    "corr": {
+     "n_end": 1413,
+     "n_within": 2
+    },
+    "null": {
+     "n_end": 1462,
+     "n_within": 6
+    },
+    "dolly": {
+     "n_end": 0,
+     "n_within": 961
+    }
+   },
+   "s/delayed": {
+    "gsm8k": {
+     "n_end": 20,
+     "n_within": 1831
+    },
+    "corr": {
+     "n_end": 32,
+     "n_within": 2036
+    },
+    "null": {
+     "n_end": 17,
+     "n_within": 1953
+    },
+    "dolly": {
+     "n_end": 739,
+     "n_within": 667
+    }
+   },
+   "s/none": {
+    "gsm8k": {
+     "n_end": 0,
+     "n_within": 0
+    },
+    "corr": {
+     "n_end": 0,
+     "n_within": 1
+    },
+    "null": {
+     "n_end": 0,
+     "n_within": 0
+    },
+    "dolly": {
+     "n_end": 0,
+     "n_within": 0
+    }
+   },
+   "s/ontime": {
+    "gsm8k": {
+     "n_end": 44,
+     "n_within": 3652
+    },
+    "corr": {
+     "n_end": 75,
+     "n_within": 3951
+    },
+    "null": {
+     "n_end": 38,
+     "n_within": 3898
+    },
+    "dolly": {
+     "n_end": 1429,
+     "n_within": 1301
+    }
+   }
+  },
+  "typing": {
+   "m/ontime": {
+    "gsm8k": {
+     "n_end": 3,
+     "n_within": 124703
+    },
+    "corr": {
+     "n_end": 5,
+     "n_within": 129595
+    },
+    "null": {
+     "n_end": 18,
+     "n_within": 128649
+    },
+    "dolly": {
+     "n_end": 134,
+     "n_within": 80512
+    }
+   },
+   "q/ontime": {
+    "gsm8k": {
+     "n_end": 2908,
+     "n_within": 4
+    },
+    "corr": {
+     "n_end": 2850,
+     "n_within": 7
+    },
+    "null": {
+     "n_end": 2909,
+     "n_within": 15
+    },
+    "dolly": {
+     "n_end": 0,
+     "n_within": 1934
+    }
+   },
+   "s/ontime": {
+    "gsm8k": {
+     "n_end": 89,
+     "n_within": 7372
+    },
+    "corr": {
+     "n_end": 145,
+     "n_within": 8039
+    },
+    "null": {
+     "n_end": 73,
+     "n_within": 7844
+    },
+    "dolly": {
+     "n_end": 2866,
+     "n_within": 2586
+    }
+   }
+  }
+ },
+ "k_c_by_form_source": "analysis/exp02/kc_train_v3.py: 3000 specs per task rendered as speech and as typing, per-task P(end | silence >= k), equal-weight mean over tasks with >= 30 points, theta 0.8; paste: k_c 0 for every class (end points only); 19 Nov",
+ "k_c_sem_asked": {
+  "speech": {
+   "Cm/A/delayed": 8,
+   "Cm/A/none": 3,
+   "Cm/A/ontime": 9,
+   "Cm/N/delayed": 18,
+   "Cm/N/none": 7,
+   "Cm/N/ontime": 15,
+   "Cq/N/delayed": 0,
+   "Cq/N/ontime": 0,
+   "Cs/A/delayed": 6,
+   "Cs/A/ontime": 6,
+   "Cs/N/delayed": 13,
+   "Cs/N/ontime": 12,
+   "Iq/N/delayed": 0,
+   "Is/A/delayed": 8,
+   "Is/A/ontime": 8
+  },
+  "typing": {
+   "Cm/A/ontime": 19,
+   "Cm/N/ontime": 20,
+   "Cq/N/ontime": 0,
+   "Cs/A/ontime": 5,
+   "Cs/N/ontime": 7,
+   "Iq/N/ontime": 6,
+   "Is/A/ontime": 4,
+   "Is/N/ontime": 16
+  }
+ },
+ "k_c_sem_asked_source": "analysis/exp02/kc_train_sem.py: 1600 specs x (speech, typing), Qwen3-8B completeness on arrived prefixes (107122 distinct), theta 0.8, all inputs; classes that never reach theta are absent (fallback: k_c_by_form_pooled); 19 Nov"
+}

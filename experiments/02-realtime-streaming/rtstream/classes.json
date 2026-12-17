@@ -1,0 +1,16 @@
+{
+  "collision": {
+    "backchannel": "The user acknowledges listening or understanding without verifying correctness, directing the assistant or adding content.",
+    "continue": "The user explicitly encourages the assistant to continue speaking or finish its thought.",
+    "confirm": "The user verifies that something is correct or was heard correctly. Optionally mention the confirmed item using literal {value}.",
+    "correction": "The user replaces a previous value with a different one. Include literal {old} for the previous value and {new} for its replacement, once each.",
+    "addition": "The user adds a short self-contained requirement to the current request without replacing anything or asking an unrelated question.",
+    "new_question": "The user asks a short standalone general knowledge question independent of the current task.",
+    "stop": "The user instructs the assistant to stop speaking or refrain from answering."
+  },
+  "wait": {
+    "ask_wait": "The user explicitly asks the assistant to wait while the user does something. Do not explicitly request silence.",
+    "will_continue": "The user signals they have more to say and will continue speaking, without explicitly requesting silence or pausing to do something.",
+    "dont_respond": "The user explicitly asks for silence or no reply, ruling out even a check-in. Merely signalling more speech or asking for time is insufficient."
+  }
+}

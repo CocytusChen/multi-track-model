@@ -1,0 +1,23 @@
+# Install this file in a dedicated Python 3.12 environment.
+--extra-index-url https://download.pytorch.org/whl/cu128
+datasets==4.2.0
+huggingface-hub==0.36.2
+langdetect==1.0.9
+latex2sympy2-extended==1.10.2
+lm-eval[ifeval]==0.4.13
+math-verify[antlr4_13_2]==0.8.0
+misaki==0.9.4
+nltk==3.10.4
+num2words==0.5.14
+numpy==2.5.4
+peft==0.17.1
+pyarrow==26.0.0
+pytest==9.1.1
+safetensors==0.8.0
+scikit-learn==1.9.1
+scipy==1.18.1
+spacy==3.8.7
+sympy==1.14.0
+tokenizers==0.22.2
+torch==2.8.0+cu128
+transformers==4.57.1

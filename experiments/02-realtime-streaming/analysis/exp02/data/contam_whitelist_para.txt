@@ -1,0 +1,73 @@
+keywords:existence	0	Somewhere\ in\ your\ answer,\ use\ the\ words\ .{1,300}?\.
+keywords:existence	1	Work\ the\ terms\ .{1,300}?\ into\ what\ you\ write\.
+keywords:existence	2	Your\ reply\ has\ to\ mention\ .{1,300}?\.
+keywords:existence	3	Make\ sure\ .{1,300}?\ each\ show\ up\ in\ the\ text\.
+keywords:frequency	0	Use\ the\ word\ ".{1,300}?"\ .{1,300}?\ .{1,300}?\ times\.
+keywords:frequency	1	The\ term\ ".{1,300}?"\ should\ occur\ .{1,300}?\ .{1,300}?\ times\ in\ what\ you\ write\.
+keywords:frequency	2	Count\ your\ uses\ of\ ".{1,300}?":\ it\ has\ to\ be\ .{1,300}?\ .{1,300}?\.
+keywords:forbidden_words	0	Avoid\ the\ words\ .{1,300}?\ entirely\.
+keywords:forbidden_words	1	Never\ write\ .{1,300}?\ anywhere\ in\ the\ reply\.
+keywords:forbidden_words	2	Keep\ .{1,300}?\ out\ of\ your\ answer\.
+keywords:letter_frequency	0	The\ letter\ ".{1,300}?"\ must\ occur\ .{1,300}?\ .{1,300}?\ times\ in\ your\ text\.
+keywords:letter_frequency	1	Count\ the\ letter\ ".{1,300}?"\ in\ what\ you\ write:\ .{1,300}?\ .{1,300}?\ occurrences\.
+keywords:letter_frequency	2	Write\ so\ that\ ".{1,300}?"\ appears\ .{1,300}?\ .{1,300}?\ times\ overall\.
+language:response_language	0	Write\ the\ whole\ thing\ in\ .{1,300}?,\ without\ switching\ to\ any\ other\ language\.
+language:response_language	1	Reply\ only\ in\ .{1,300}?\.
+language:response_language	2	Use\ .{1,300}?\ and\ nothing\ else\ for\ every\ part\ of\ the\ reply\.
+length_constraints:number_sentences	0	Write\ .{1,300}?\ .{1,300}?\ sentences\.
+length_constraints:number_sentences	1	Keep\ the\ sentence\ count\ .{1,300}?\ .{1,300}?\.
+length_constraints:number_sentences	2	In\ total,\ use\ .{1,300}?\ .{1,300}?\ sentences\.
+length_constraints:number_paragraphs	0	Split\ the\ reply\ into\ .{1,300}?\ paragraphs,\ with\ a\ line\ of\ three\ asterisks\ \(\*\*\*\)\ between\ neighbouring\ ones\.
+length_constraints:number_paragraphs	1	Write\ .{1,300}?\ paragraphs\ and\ put\ \*\*\*\ on\ its\ own\ line\ between\ each\ pair\.
+length_constraints:number_paragraphs	2	Give\ me\ .{1,300}?\ blocks\ of\ text\ divided\ by\ \*\*\*\ markers\.
+length_constraints:number_words	0	Use\ .{1,300}?\ .{1,300}?\ words\.
+length_constraints:number_words	1	Keep\ the\ length\ .{1,300}?\ .{1,300}?\ words\.
+length_constraints:number_words	2	The\ word\ count\ of\ your\ reply\ should\ be\ .{1,300}?\ .{1,300}?\.
+length_constraints:nth_paragraph_first_word	0	Write\ exactly\ .{1,300}?\ paragraphs\ separated\ by\ single\ blank\ lines;\ paragraph\ number\ .{1,300}?\ opens\ with\ the\ word\ ".{1,300}?"\.
+length_constraints:nth_paragraph_first_word	1	Use\ .{1,300}?\ paragraphs\ with\ a\ blank\ line\ between\ them,\ and\ begin\ paragraph\ .{1,300}?\ with\ ".{1,300}?"\.
+length_constraints:nth_paragraph_first_word	2	Organise\ it\ as\ .{1,300}?\ blank\-line\-separated\ paragraphs;\ the\ first\ word\ of\ paragraph\ .{1,300}?\ is\ ".{1,300}?"\.
+detectable_content:number_placeholders	0	Leave\ .{1,300}?\ .{1,300}?\ fill\-in\ slots\ in\ square\ brackets,\ like\ \[name\]\.
+detectable_content:number_placeholders	1	Include\ .{1,300}?\ .{1,300}?\ bracketed\ placeholders\ such\ as\ \[date\]\.
+detectable_content:number_placeholders	2	Put\ .{1,300}?\ .{1,300}?\ blanks\ in\ square\ brackets,\ e\.g\.\ \[city\],\ into\ the\ text\.
+detectable_content:postscript	0	Close\ with\ a\ postscript\ that\ begins\ with\ .{1,300}?
+detectable_content:postscript	1	Add\ a\ note\ at\ the\ very\ end,\ starting\ with\ .{1,300}?
+detectable_content:postscript	2	Finish\ by\ adding\ a\ postscript\ introduced\ by\ .{1,300}?
+detectable_format:number_bullet_lists	0	Format\ it\ as\ exactly\ .{1,300}?\ markdown\ bullets,\ each\ line\ starting\ with\ "\*\ "\.
+detectable_format:number_bullet_lists	1	Use\ .{1,300}?\ bullet\ points,\ no\ more\ and\ no\ fewer,\ written\ as\ "\*\ item"\ lines\.
+detectable_format:number_bullet_lists	2	Give\ exactly\ .{1,300}?\ items\ as\ a\ markdown\ list\ with\ \*\ at\ the\ start\ of\ each\ line\.
+detectable_format:constrained_response	0	Reply\ with\ only\ one\ of\ these:\ "My\ answer\ is\ maybe\."\ or\ "My\ answer\ is\ no\."\ or,\ failing\ those,\ "My\ answer\ is\ yes\."
+detectable_format:constrained_response	1	Pick\ one\ sentence\ to\ reply\ with,\ either\ "My\ answer\ is\ no\."\ or\ else\ "My\ answer\ is\ yes\."\ or\ else\ "My\ answer\ is\ maybe\."
+detectable_format:constrained_response	2	Answer\ with\ exactly\ one\ of\ three\ sentences,\ listed\ here\ in\ no\ particular\ order:\ "My\ answer\ is\ maybe\."\ /\ "My\ answer\ is\ no\."\ /\ "My\ answer\ is\ yes\."
+detectable_format:number_highlighted_sections	0	Mark\ .{1,300}?\ .{1,300}?\ parts\ as\ highlighted\ by\ wrapping\ them\ in\ single\ asterisks,\ like\ \*this\ part\*\.
+detectable_format:number_highlighted_sections	1	Emphasise\ .{1,300}?\ .{1,300}?\ passages\ with\ \*asterisks\*\ around\ them\.
+detectable_format:number_highlighted_sections	2	Use\ markdown\ emphasis\ \(\*\.\.\.\*\)\ on\ .{1,300}?\ .{1,300}?\ spans\ of\ text\.
+detectable_format:multiple_sections	0	Organise\ the\ reply\ into\ .{1,300}?\ parts,\ each\ opening\ with\ a\ header\ line\ ".{1,300}?\ 1",\ ".{1,300}?\ 2",\ and\ so\ on\.
+detectable_format:multiple_sections	1	Break\ it\ into\ .{1,300}?\ numbered\ sections;\ start\ each\ with\ the\ label\ .{1,300}?\ followed\ by\ its\ number\.
+detectable_format:multiple_sections	2	Use\ .{1,300}?\ sections,\ headed\ .{1,300}?\ 1,\ .{1,300}?\ 2\ and\ onward\.
+detectable_format:json_format	0	Format\ the\ whole\ reply\ as\ valid\ JSON;\ a\ ```json\ code\ fence\ around\ it\ is\ fine\.
+detectable_format:json_format	1	Return\ nothing\ but\ a\ JSON\ object\ \(code\ fences\ allowed\)\.
+detectable_format:json_format	2	Everything\ you\ write\ must\ parse\ as\ JSON\.
+detectable_format:title	0	Give\ the\ reply\ a\ title\ enclosed\ in\ double\ angle\ brackets,\ for\ example\ <<a\ short\ title>>\.
+detectable_format:title	1	Start\ with\ a\ heading\ written\ as\ <<Your\ Title\ Here>>\.
+detectable_format:title	2	Put\ a\ title\ in\ <<double\ angle\ brackets>>\ somewhere\ in\ the\ reply\.
+combination:two_responses	0	Write\ two\ distinct\ answers,\ with\ a\ line\ of\ six\ asterisks\ \(\*\*\*\*\*\*\)\ between\ them\ and\ nowhere\ else\.
+combination:two_responses	1	Offer\ two\ different\ versions,\ divided\ by\ \*\*\*\*\*\*\ and\ with\ no\ other\ use\ of\ that\ marker\.
+combination:two_responses	2	Give\ me\ two\ alternative\ replies\ separated\ by\ six\ stars:\ \*\*\*\*\*\*
+startend:end_checker	0	End\ with\ the\ exact\ words\ ".{1,300}?"\ and\ write\ nothing\ after\ them\.
+startend:end_checker	1	The\ last\ thing\ in\ your\ reply\ must\ be\ ".{1,300}?",\ with\ nothing\ following\.
+startend:end_checker	2	Close\ the\ reply\ with\ ".{1,300}?"\ as\ the\ final\ words\.
+startend:quotation	0	Put\ the\ entire\ reply\ inside\ one\ pair\ of\ double\ quotes\.
+startend:quotation	1	Enclose\ everything\ you\ write\ in\ double\ quotation\ marks,\ from\ the\ first\ character\ to\ the\ last\.
+startend:quotation	2	Your\ reply\ should\ begin\ and\ end\ with\ a\ "\ character\.
+change_case:capital_word_frequency	0	Use\ .{1,300}?\ .{1,300}?\ fully\ capitalised\ words,\ LIKE\ THIS\.
+change_case:capital_word_frequency	1	Write\ .{1,300}?\ .{1,300}?\ words\ entirely\ in\ upper\ case\.
+change_case:capital_word_frequency	2	The\ number\ of\ all\-caps\ words\ should\ be\ .{1,300}?\ .{1,300}?\.
+change_case:english_capital	0	Respond\ in\ English,\ using\ uppercase\ letters\ throughout\.
+change_case:english_capital	1	Write\ it\ in\ English\ and\ in\ capitals\ only,\ every\ letter\.
+change_case:english_capital	2	Answer\ in\ English\ with\ no\ lowercase\ letters\ at\ all\.
+change_case:english_lowercase	0	Respond\ in\ English\ and\ keep\ every\ letter\ lowercase;\ no\ capitals\.
+change_case:english_lowercase	1	Write\ it\ in\ English\ using\ only\ small\ letters,\ even\ at\ the\ start\ of\ sentences\.
+change_case:english_lowercase	2	Answer\ in\ English\ without\ a\ single\ uppercase\ letter\.
+punctuation:no_comma	0	Don't\ use\ a\ single\ comma\ anywhere\.
+punctuation:no_comma	1	Avoid\ commas\ completely\.
+punctuation:no_comma	2	Write\ it\ without\ any\ commas\.

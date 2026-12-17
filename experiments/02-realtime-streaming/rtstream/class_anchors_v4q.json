@@ -1,0 +1,20 @@
+{
+  "contrast": {
+    "ask_wait": "It asks the assistant to wait while the user does or finds something; it does not say more speech is coming and it does not forbid any reply.",
+    "dont_respond": "It asks for no reply at all, not even a short check-in; it is not merely saying more is coming or asking for time."
+  },
+  "anchors": {
+    "train": {
+      "ask_wait": [
+        "Can you give me a sec to find it?",
+        "Mind hanging on while I grab my notes?",
+        "Can you wait a bit while I look that up?"
+      ],
+      "dont_respond": [
+        "Can you just not say anything for a bit?",
+        "I'm still thinking, mind not answering yet?",
+        "Can you keep quiet while I think this through?"
+      ]
+    }
+  }
+}

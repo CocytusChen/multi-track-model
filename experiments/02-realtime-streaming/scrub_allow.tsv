@@ -1,0 +1,62 @@
+# File glob, row ID or *, and context pattern.
+# Run-relative scratch paths and synthetic test paths.
+analysis/exp02/build3_build.py	*	build[/]scratch/\w+\.jsonl\.gz
+analysis/exp02/build3_checkin.py	*	build[/]scratch/wait\.jsonl\.gz
+analysis/exp02/build3_repairs.py	*	build[/]scratch/sources\.jsonl\.gz
+analysis/exp02/checkin_p2_build.py	*	build[/]scratch/(?:sources|replay_audit)\.jsonl\.gz
+analysis/exp02/checkin_p2_option_b.py	*	build_b[/]scratch/families\.jsonl\.gz
+analysis/exp02/checkin_p2_splice.py	*	build[/]scratch/replay_audit\.jsonl\.gz
+scripts/build3_reference_decode.sh	*	\$out[/]scratch/collision_c
+scripts/build3_reference_redecode.sh	*	\$out[/]scratch/collision_c
+scripts/build3_regen.sh	*	\$out[/]scratch/\$stage
+scripts/collision_fix.sh	*	\$root[/]scratch/\$stage
+scripts/deferred_b18.sh	*	\$R[/]scratch/(?:xdg|vllm|triton|config)
+scripts/deferred_b19.sh	*	\$R[/]scratch/(?:xdg|vllm|triton|config)
+scripts/retention_r1.sh	*	\$(?:out|R1_OUTPUT_ROOT)[/]scratch/
+tests/test_build3_guard_cleanup.py	*	'[/]x/run[/]scratch/'
+tests/test_checkin_p2.py	*	build[/]scratch/replay_audit\.jsonl\.gz
+tests/test_checkin_p2_b.py	*	build[/]scratch/replay_audit\.jsonl\.gz
+# Ordinary brevity wording in frozen prompts, feature vocabulary, report labels and test fixtures.
+analysis/exp02/build3_additions.py	*	br[i]ef extra wish(?:es)?
+analysis/exp02/build3_candidate_score.py	*	a br[i]ef acknowledgement of the wait request
+analysis/exp02/build3_explain.py	*	br[i]ef acknowledgement inside a question-form|br[i]ef-ack-like
+analysis/exp02/build3_mde.py	*	br[i]ef="Build 3 power analysis"
+analysis/exp02/build3_uptake.py	*	bit little br[i]ef briefly short
+analysis/exp02/checkin_p2_gate.py	*	a br[i]ef check-in that contains no answer content
+analysis/exp02/collision_additions.py	*	polite openings and br[i]ef recaps
+analysis/exp02/collision_gate.py	*	a greeting or a br[i]ef recap|cite br[i]ef evidence
+analysis/exp02/collision_judge_v3.py	*	a br[i]ef recap|cite br[i]ef evidence|Give br[i]ef evidence
+analysis/exp02/collision_label_estimates.py	*	polite openings and br[i]ef recaps
+rtstream/collision_forms_v1.json	*	end with a br[i]ef analogy
+rtstream/teacher.py	*	be br[i]ef: the key steps|be as br[i]ef as it allows
+tests/test_timing_boundary.py	*	This is a br[i]ef unrelated reply
+# Export detector definitions, a run-relative input path and synthetic fixtures.
+scripts/data/check_scrub_exp02.py	17	"hardware": r"|\||\\b
+scripts/data/check_scrub_exp02.py	18	"site path": r"|\||\\b
+scripts/data/check_scrub_exp02.py	19	"storage default": r"
+scripts/data/check_scrub_exp02.py	20	"backup / cluster": r"|\||\\b
+scripts/data/check_scrub_exp02.py	21	"remote session": r"|\||\\b
+scripts/data/check_scrub_exp02.py	23	"coordination": r"|\||\\b
+scripts/data/check_scrub_exp02.py	24	\\bgpu\\d\+ session
+scripts/data/exp02_release_assets.py	132	COORDINATION = re\.compile|\\b
+scripts/data/pii_scan_exp02.py	251	build[/]scratch/sources\.jsonl\.gz
+tests/test_hf_exp02_export.py	270	RTX 3050 [/][h]ome/example/workdir
+tests/test_hf_exp02_export.py	286	writer[@]example\.test
+tests/test_hf_exp02_export.py	301	[/][h]ome/example/downloads
+tests/test_hf_exp02_export.py	321	user[@]example\.test
+tests/test_hf_exp02_export.py	334	user[@]example\.test
+tests/test_hf_exp02_export.py	354	jane[@]example\.test
+tests/test_hf_b3_guard_export.py	96	mail[@]example\.test
+tests/test_hf_b3_guard_export.py	110	mail[@]example\.test
+# Release docs: ordinary use of "brief" (acknowledgement, check-in, visible working).
+docs/*.md	*	\bbrief (?:visible working|ack|acknowledgement|check-in)\b
+docs/method.md	185	\bsays a brief\b
+# Closed-model disclosure: the provenance audit names Codex and Claude as authors and cites the task notes (briefs).
+analysis/exp02/release_text_*.py	*	\bCodex\b
+tests/test_release_text_provenance.py	*	\b[Cc]odex\b
+analysis/exp02/release_text_lineage.py	*	\bbrief\b
+analysis/exp02/release_text_direction.py	1653	described in the brief
+analysis/exp02/release_text_provenance.py	1305	Claude-Session:
+analysis/exp02/release_text_direction.py	192	build[/]scratch/wait\.jsonl\.gz
+README.md	*	\bCodex\b
+docs/*.md	*	\bCodex\b

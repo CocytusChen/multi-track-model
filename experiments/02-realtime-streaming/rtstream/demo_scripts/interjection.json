@@ -1,0 +1,30 @@
+[
+  {"t": 0.28, "text": "Can"},
+  {"t": 0.56, "text": " you walk"},
+  {"t": 0.96, "text": " me step"},
+  {"t": 1.27, "text": " by step"},
+  {"t": 1.94, "text": " through how"},
+  {"t": 2.38, "text": " to repot"},
+  {"t": 2.96, "text": " a plant"},
+  {"t": 3.32, "text": " without damaging"},
+  {"t": 3.81, "text": " its roots?"},
+  {
+    "kind": "backchannel",
+    "anchor": "reply_start",
+    "offset_s": 0.28,
+    "units": [{"t": 0.12, "text": "Mm-hmm."}]
+  },
+  {
+    "kind": "interject",
+    "label": "new_question",
+    "anchor": "reply_start",
+    "offset_s": 0.92,
+    "response_needed": true,
+    "units": [
+      {"t": 0.12, "text": "Actually,"},
+      {"t": 0.40, "text": " how often"},
+      {"t": 0.78, "text": " should I water"},
+      {"t": 1.13, "text": " a cactus?"}
+    ]
+  }
+]

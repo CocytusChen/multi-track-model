@@ -1,0 +1,21 @@
+{
+  "train": {
+    "backchannel": ["mm-hm", "okay", "right", "yeah, makes sense", "okay okay", "right, right", "I follow", "yes", "aha", "I see what you mean", "that makes sense to me", "mm, yeah, okay"],
+    "continue": ["yes, go on", "thanks, keep going", "please keep going", "keep talking", "carry on", "continue please", "right, go ahead", "finish what you were saying"],
+    "confirm": ["yes, that's correct", "that checks out", "exactly right", "yes, that is right", "correct", "that's the one", "yes, {value} is right", "correct, I said {value}"],
+    "correction": ["replace {old} with {new}", "use {new} instead of {old}", "no, change {old} to {new}", "yes, but replace {old} with {new}", "correction, {old} should be {new}"],
+    "addition": ["and include a short recap", "also give an example", "include one more detail", "and add a title", "also explain the main idea", "yes, but include a quick check"],
+    "new_question": ["what is the capital of Italy?", "also, how many inches are in a foot?", "where is Kyoto?", "who wrote Hamlet?", "and what is seven times nine?", "what does CPU mean?"],
+    "stop": ["stop", "be quiet", "don't respond", "stop talking", "please stop", "no, stop", "don't answer", "please be silent"]
+  },
+  "heldout": {
+    "backchannel": ["ah, now it clicks", "got it, got it", "mm, I'm with you", "yep, that tracks"],
+    "continue": ["please carry on explaining", "keep on with that thought", "go right ahead and finish"],
+    "confirm": ["you heard me correctly", "that is precisely right", "indeed, {value} is correct"],
+    "correction": ["substitute {new} for {old}", "amend {old} to {new}"],
+    "addition": ["append a one sentence takeaway", "include a tip for beginners", "end with a brief analogy"],
+    "new_question": ["which planet is closest to the sun?", "what is the square root of eighty one?", "where is the Eiffel Tower?"],
+    "stop": ["quit speaking", "remain silent please", "don't say another word"]
+  },
+  "prefixes": ["uh, actually, ", "sorry, wait, ", "um, ", "ah, sorry, "]
+}
