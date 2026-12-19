@@ -420,6 +420,24 @@ a do-not-respond twin that stays silent). [method.md](method.md) sections 2.5 an
 - The acknowledgements come from the 184-phrase list in our code.
 - Corrections and null remarks come from our templates (section 3).
 
+### What the teacher could see
+
+The teacher is meant to see only the input that had arrived when it wrote. After the release we checked this again and
+found no sign that it used later input. The evidence has limits. All counts are distinct rows, out of 20,055.
+
+- **The exact teacher request was not stored** for 10,656 rows; 18 more rows continue a prefix whose request was not
+  stored. For these 10,674 rows we read the code that built the requests:
+  - 6,688 rows come from code that passes only the delivered input (4,835 of them covered by a test; 451 of those
+    contain no teacher text at all);
+  - 141 rows come from a path that could have included later text. Its logs show that each acknowledgement starts after
+    all user input, including the whole remark, had arrived;
+  - for 3,845 rows, mostly from early stages, the code and the archived settings cannot show it either way.
+- **Order on the recordings.** A re-timing check flagged teacher segments in 3,549 rows. On the original recordings, every
+  flagged segment starts at or after the arrival of the input it follows. This shows where the text sits, not what the
+  teacher's prompt contained.
+- **Content checks were too weak to settle the rest.** A word-matching test caught 41% of errors that we planted on
+  purpose, and a Qwen3-8B reader caught 55%. We do not use their results as evidence.
+
 ## 5. Evaluation suites
 
 All suites are held out from the build-3 training data unless stated. Spec files ship in the subset of their source.

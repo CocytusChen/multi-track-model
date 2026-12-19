@@ -409,6 +409,8 @@ rules; rounded bars; explicit-wait gates registered under a detector that contra
   is listed in [data.md](data.md) with whether it can be fixed for general use.
 - Thinking and speaking never overlap in the data; the format supports finer interleaving, but we did not train it.
 - Blind labels come from a single model family.
+- For 3,845 of the 20,055 distinct training rows, we cannot show from stored records or code that the teacher saw only
+  the input that had arrived. We found no sign that it used later input ([data.md](data.md), section 4).
 - The final model was trained before a privacy review removed 45 WildChat rows (49 rows of the mix) from the released data.
   The released mix therefore differs slightly from the training mix, and the reported run cannot be repeated exactly.
 
